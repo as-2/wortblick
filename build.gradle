@@ -38,13 +38,16 @@ processResources {
     filesMatching('fabric.mod.json') { expand metadata }
 }
 
-def voices = layout.projectDirectory.dir(providers.gradleProperty('voiceDir').getOrElse('generated/voice'))
-sourceSets.main.resources.srcDir(voices)
+// A fresh checkout includes a small, working set of spoken phrases.
+def fullSpeech = providers.gradleProperty('voices').isPresent()
+def hasFullIndex = file('generated/voice/wortblick-voices.tsv').isFile()
+def defaultVoiceDir = (fullSpeech || hasFullIndex) ? 'generated/voice' : 'src/pilot/resources'
+sourceSets.main.resources.srcDir(providers.gradleProperty('voiceDir').getOrElse(defaultVoiceDir))
 tasks.register('generateSpeech', Exec) {
     description = 'Prepare offline German audio with Piper. See tools/requirements.txt.'
     commandLine 'python3', 'tools/voices.py'
 }
-if (providers.gradleProperty('voices').isPresent()) {
+if (fullSpeech) {
     processResources.dependsOn(generateSpeech)
     sourcesJar.dependsOn(generateSpeech)
 }
