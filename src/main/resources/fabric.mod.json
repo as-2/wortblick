@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "wortblick",
+  "version": "${version}",
+  "name": "Wortblick",
+  "description": "Learn German nouns and pronunciation while playing Minecraft.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.wortblick.Wortblick"] },
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "=${mc}",
+    "java": ">=25",
+    "fabric-api": ">=${api}"
+  }
+}
