@@ -97,6 +97,7 @@ def render(job):
 
 
 def main():
+    global OUT
     parser = argparse.ArgumentParser()
     parser.add_argument('--cache', type=Path, default=ROOT/'.voice-cache')
     parser.add_argument('--jobs', type=int, default=2)
@@ -108,6 +109,7 @@ def main():
     de = german(cache)
     phrases = manifest(de)
     if args.pilot:
+        OUT = ROOT / 'generated/pilot'
         keys = {'block.minecraft.'+x for x in ('stone','crafting_table','red_bed','oak_planks')}
         keys.update(('item.minecraft.diamond_pickaxe','item.minecraft.bread','item.minecraft.golden_apple',
                      'entity.minecraft.pig','menu.returnToGame','menu.singleplayer','menu.options'))

@@ -4,6 +4,7 @@ import com.mojang.blaze3d.platform.InputConstants;
 import java.nio.file.Path;
 import java.util.concurrent.TimeUnit;
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
@@ -44,9 +45,18 @@ public final class Wortblick implements ClientModInitializer {
         ResourceLoader.get(PackType.CLIENT_RESOURCES).registerReloadListener(id("languages"),
                 (ResourceManagerReloadListener) manager -> reload(Minecraft.getInstance()));
         ClientTickEvents.END_CLIENT_TICK.register(this::tick);
+        ItemTooltipCallback.EVENT.register((stack, context, flags, lines) -> {
+            var game = Minecraft.getInstance();
+            if (game.gui.screen() != null && german(game)) MenuHelp.tooltip(stack, lines, lex, config);
+        });
         ScreenEvents.AFTER_INIT.register((game, screen, width, height) -> {
             speech.enterMenu();
             hand = target = null;
+            ScreenEvents.afterExtract(screen).register((current, graphics) -> {
+                if (game.gui.screen() == current && game.gui.overlay() == null && german(game)
+                        && game.isWindowActive()) MenuHelp.extract(current, graphics, lex, config, speech);
+                else speech.clear(HOVER);
+            });
             ScreenEvents.remove(screen).register(old -> speech.clear(HOVER));
         });
         HudElementRegistry.addLast(id("words"), graphics -> {

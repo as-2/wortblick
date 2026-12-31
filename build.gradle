@@ -38,7 +38,7 @@ processResources {
     filesMatching('fabric.mod.json') { expand metadata }
 }
 
-def voices = layout.projectDirectory.dir('generated/voice')
+def voices = layout.projectDirectory.dir(providers.gradleProperty('voiceDir').getOrElse('generated/voice'))
 sourceSets.main.resources.srcDir(voices)
 tasks.register('generateSpeech', Exec) {
     description = 'Prepare offline German audio with Piper. See tools/requirements.txt.'
