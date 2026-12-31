@@ -1,0 +1,2145 @@
+block.minecraft.acacia_button	c476fe24aecd4f73	m
+block.minecraft.acacia_door	8f2cf00c2e8b5e47	f
+block.minecraft.acacia_fence	5266f03512d1b602	m
+block.minecraft.acacia_fence_gate	8e6ee5c1edda92e6	n
+block.minecraft.acacia_hanging_sign	d5f6c2ad9f9ac92f	n
+block.minecraft.acacia_leaves	e4b9f2ca89d4cead	n
+block.minecraft.acacia_log	1749fc16e698dc79	m
+block.minecraft.acacia_planks	b6582a0094ecb86b	pl
+block.minecraft.acacia_pressure_plate	503371ed3dfed838	f
+block.minecraft.acacia_sapling	719b9ea4a65b2484	m
+block.minecraft.acacia_shelf	6be9e81b3296130d	n
+block.minecraft.acacia_sign	1dabfdc6f5c9d9fe	n
+block.minecraft.acacia_slab	e32bf3d6312d0b17	f
+block.minecraft.acacia_stairs	e95a419e2dcbe0c3	f
+block.minecraft.acacia_trapdoor	14ca8d5de9656b33	f
+block.minecraft.acacia_wall_hanging_sign	a8c67cb810bec1aa	n
+block.minecraft.acacia_wall_sign	7ec2d8466a18bcb5	n
+block.minecraft.acacia_wood	b52c3d36b1ced356	n
+block.minecraft.activator_rail	087ac4f8a8309827	f
+block.minecraft.air	34d875437d8f99d7	f
+block.minecraft.allium	b6290a576f6372bc	m
+block.minecraft.amethyst_block	7a87c1af50b5c47a	m
+block.minecraft.amethyst_cluster	033f24955a5f23be	m
+block.minecraft.ancient_debris	6295e008f04e3b45	m	antike Schrott
+block.minecraft.andesite	b8ad4f6f0f6996ec	m
+block.minecraft.andesite_slab	480d05de43728d57	f
+block.minecraft.andesite_stairs	82a9cc833391efb8	f
+block.minecraft.andesite_wall	f856d7d9f6940662	f
+block.minecraft.anvil	aa49603956327870	m
+block.minecraft.attached_melon_stem	e7e5a65b2272d0b1	f
+block.minecraft.attached_pumpkin_stem	45285421a3dada62	f
+block.minecraft.azalea	9356781f82cc73a2	f
+block.minecraft.azalea_leaves	27e45d5e2a0ba82b	n
+block.minecraft.azure_bluet	2e743838c0121fc4	n
+block.minecraft.bamboo	146df9a1bc0a730e	m
+block.minecraft.bamboo_block	49ddd7acd22234bb	m
+block.minecraft.bamboo_button	11270543cef08ed6	m
+block.minecraft.bamboo_door	85d5309ff2cd6acf	f
+block.minecraft.bamboo_fence	cf5b3923c35720a8	m
+block.minecraft.bamboo_fence_gate	4735b0da2c0b2060	n
+block.minecraft.bamboo_hanging_sign	307ee68b7528e540	n
+block.minecraft.bamboo_mosaic	d425eed997d86521	n
+block.minecraft.bamboo_mosaic_slab	fffe9cd282d3c0d0	f
+block.minecraft.bamboo_mosaic_stairs	637aad879a6b662c	f
+block.minecraft.bamboo_planks	e6396a1451fa3801	pl
+block.minecraft.bamboo_pressure_plate	8a16aed21836acb3	f
+block.minecraft.bamboo_sapling	98a6226b5a39b1f0	m
+block.minecraft.bamboo_shelf	54e030f967718929	n
+block.minecraft.bamboo_sign	a849ddd243f7edcb	n
+block.minecraft.bamboo_slab	4a94ffd1f32bacb4	f
+block.minecraft.bamboo_stairs	9cbe64e0dd848196	f
+block.minecraft.bamboo_trapdoor	18d47384c3bafa6a	f
+block.minecraft.bamboo_wall_hanging_sign	ee373b0e177593c4	n
+block.minecraft.bamboo_wall_sign	0953d3bc6dbc35ec	n
+block.minecraft.barrel	21b10428a3ae8b38	n
+block.minecraft.barrier	d23e782be80383fe	f
+block.minecraft.basalt	35242e5505fb5513	m
+block.minecraft.beacon	3e9dbe0aa1d361ea	n
+block.minecraft.bedrock	5fbf00104968e0be	n
+block.minecraft.bee_nest	64d4f17e84a9e83e	n
+block.minecraft.beehive	2ae9260959522fa9	m
+block.minecraft.beetroots	17b1adb417880d51	f	rote Bete
+block.minecraft.bell	d5abcd38a56bf911	f
+block.minecraft.big_dripleaf	53d791563eefb3fc	n	große Tropfblatt
+block.minecraft.big_dripleaf_stem	2b458681351eb84a	m	große Tropfblattstiel
+block.minecraft.birch_button	87a9faffe8c8d7fe	m
+block.minecraft.birch_door	11118405e1639606	f
+block.minecraft.birch_fence	418b424a89874787	m
+block.minecraft.birch_fence_gate	518dbd6dc88b6e3b	n
+block.minecraft.birch_hanging_sign	4a714cdd12a20f42	n
+block.minecraft.birch_leaves	1a12a30b8b9becf0	n
+block.minecraft.birch_log	4a3a22f85b4fd4a7	m
+block.minecraft.birch_planks	5175ee6a41d51fab	pl
+block.minecraft.birch_pressure_plate	45e9bad2634c52ee	f
+block.minecraft.birch_sapling	514e61c5f09429b4	m
+block.minecraft.birch_shelf	0687d2173fda4889	n
+block.minecraft.birch_sign	a474149ee92c6f37	n
+block.minecraft.birch_slab	1bf8a1ac3731a22a	f
+block.minecraft.birch_stairs	55a50e4fd1033d67	f
+block.minecraft.birch_trapdoor	1e949067fff2b737	f
+block.minecraft.birch_wall_hanging_sign	0ce76fc3c2bcdeb3	n
+block.minecraft.birch_wall_sign	cc7d2b2848bf8acb	n
+block.minecraft.birch_wood	177f554401cc6a58	n
+block.minecraft.black_banner	330f6fc805f88f5f	n	schwarze Banner
+block.minecraft.black_bed	192367b291ba0c4d	n	schwarze Bett
+block.minecraft.black_candle	5c2d49495d2cb89b	f	schwarze Kerze
+block.minecraft.black_candle_cake	58d7a579468d5d05	m
+block.minecraft.black_carpet	eb28ed7ed73ca21e	m	schwarze Teppich
+block.minecraft.black_concrete	197c9ceab8d6cc45	m	schwarze Beton
+block.minecraft.black_concrete_powder	1032af38afa26752	m	schwarze Trockenbeton
+block.minecraft.black_concrete_slab	2dcd0369d872a148	f	schwarze Betonstufe
+block.minecraft.black_concrete_stairs	3743e73f21ae0afa	f	schwarze Betontreppe
+block.minecraft.black_glazed_terracotta	808fcfab72ff0307	f	schwarze glasierte Keramik
+block.minecraft.black_shulker_box	40ce7890450660b5	f	schwarze Shulker-Kiste
+block.minecraft.black_stained_glass	8c511e6a877d2031	n	schwarze Glas
+block.minecraft.black_stained_glass_pane	4b0e8fe38803bf1c	f	schwarze Glasscheibe
+block.minecraft.black_terracotta	1efe8e1bdeb3b442	f	schwarze Keramik
+block.minecraft.black_wool	5022621ea810132a	f	schwarze Wolle
+block.minecraft.black_wool_slab	e61cd8e6c78ca987	f	schwarze Wollstufe
+block.minecraft.black_wool_stairs	a18b9993ec684639	f	schwarze Wolltreppe
+block.minecraft.blackstone	ca3117338318dcbf	m
+block.minecraft.blackstone_slab	a57a84a492bbd7ce	f
+block.minecraft.blackstone_stairs	ffa7653899b6854a	f
+block.minecraft.blackstone_wall	49969e5ddf442f08	f
+block.minecraft.blast_furnace	e9bb51b1aa4bcebc	m
+block.minecraft.blue_banner	724ca5ddbbaaa663	n	blaue Banner
+block.minecraft.blue_bed	45084f7bc0ea5237	n	blaue Bett
+block.minecraft.blue_candle	74cd5b7719fbccb6	f	blaue Kerze
+block.minecraft.blue_candle_cake	709efd0e66be39e2	m
+block.minecraft.blue_carpet	934132a5e0578c2e	m	blaue Teppich
+block.minecraft.blue_concrete	8dfae213cbf91484	m	blaue Beton
+block.minecraft.blue_concrete_powder	fd6bce8f52af1e07	m	blaue Trockenbeton
+block.minecraft.blue_concrete_slab	998d2b9a7afd0c80	f	blaue Betonstufe
+block.minecraft.blue_concrete_stairs	63e48b355c518544	f	blaue Betontreppe
+block.minecraft.blue_glazed_terracotta	86d04ce9cb524d7f	f	blaue glasierte Keramik
+block.minecraft.blue_ice	e6e2015bbf20b53c	n
+block.minecraft.blue_orchid	2adc1682af640164	f	blaue Orchidee
+block.minecraft.blue_shulker_box	ef93f1aea78a768c	f	blaue Shulker-Kiste
+block.minecraft.blue_stained_glass	a2a06d3f943a4e99	n	blaue Glas
+block.minecraft.blue_stained_glass_pane	46ec2ead8c6593b6	f	blaue Glasscheibe
+block.minecraft.blue_terracotta	6befcc159cea08e2	f	blaue Keramik
+block.minecraft.blue_wool	0a2906589748a5f7	f	blaue Wolle
+block.minecraft.blue_wool_slab	aec30df80c5f3cbf	f	blaue Wollstufe
+block.minecraft.blue_wool_stairs	4afe79b9170a67d4	f	blaue Wolltreppe
+block.minecraft.bone_block	0e28b6c12d0105a2	m
+block.minecraft.bookshelf	44a9edcc84bbfafe	n
+block.minecraft.brain_coral	a829c203c6a6a662	f
+block.minecraft.brain_coral_block	662f067d94d78244	m
+block.minecraft.brain_coral_fan	91791e757305b626	m
+block.minecraft.brain_coral_wall_fan	840bc4984f93326e	m
+block.minecraft.brewing_stand	086f8b7fa849954b	m
+block.minecraft.brick_slab	173d31e28873ec25	f
+block.minecraft.brick_stairs	613462574dfa8d39	f
+block.minecraft.brick_wall	b49507e07fb4f09a	f
+block.minecraft.bricks	2ad23dd5a1b34ada	pl
+block.minecraft.brittle_ice	f3e1cbf358bb5d6b	n
+block.minecraft.brown_banner	0de7dc70cb3f257d	n	braune Banner
+block.minecraft.brown_bed	2f1dd83f4a9385d3	n	braune Bett
+block.minecraft.brown_candle	ae354209972a0f2d	f	braune Kerze
+block.minecraft.brown_candle_cake	8e78822b99fedcda	m
+block.minecraft.brown_carpet	29d0925e9faadbae	m	braune Teppich
+block.minecraft.brown_concrete	8b624ae7bbb793dd	m	braune Beton
+block.minecraft.brown_concrete_powder	2dbfb13ad4c059a1	m	braune Trockenbeton
+block.minecraft.brown_concrete_slab	3b26c239cfbd1209	f	braune Betonstufe
+block.minecraft.brown_concrete_stairs	714da9da57e837e1	f	braune Betontreppe
+block.minecraft.brown_glazed_terracotta	44930bc259c5ca0c	f	braune glasierte Keramik
+block.minecraft.brown_mushroom	50e83e55fa6a8355	m	braune Pilz
+block.minecraft.brown_mushroom_block	a8221aa23b681a72	m	braune Pilzblock
+block.minecraft.brown_shulker_box	20e09b7d230cfb04	f	braune Shulker-Kiste
+block.minecraft.brown_stained_glass	e84da03782b00253	n	braune Glas
+block.minecraft.brown_stained_glass_pane	941bc4ecaf89c40c	f	braune Glasscheibe
+block.minecraft.brown_terracotta	400cf6a5b97a923d	f	braune Keramik
+block.minecraft.brown_wool	94c0e3e243e15277	f	braune Wolle
+block.minecraft.brown_wool_slab	7cf4fbfba9e4ffdb	f	braune Wollstufe
+block.minecraft.brown_wool_stairs	560914a1390b6012	f	braune Wolltreppe
+block.minecraft.bubble_column	f05693a979e1bc2b	f
+block.minecraft.bubble_coral	fe1363fb1a0a2c69	f
+block.minecraft.bubble_coral_block	7ba59c24fa74c3b1	m
+block.minecraft.bubble_coral_fan	0ab4f61413a432b0	m
+block.minecraft.bubble_coral_wall_fan	d727bc6e57657b54	m
+block.minecraft.budding_amethyst	ff67cfe52bb0d3a4	m
+block.minecraft.bush	9c5fc5624cb23f83	m
+block.minecraft.cactus	a6e2b59abd0363b7	m
+block.minecraft.cactus_flower	4e1ba9b81d833025	f
+block.minecraft.cake	5217cbb8e93d1d18	m
+block.minecraft.calcite	8308741282fe7b9f	m
+block.minecraft.calcite_pillar	1aea03283896fbed	f
+block.minecraft.calcite_slab	efce94d9349c360c	f
+block.minecraft.calcite_stairs	3fa885a6b3f5b2ac	f
+block.minecraft.calcite_wall	995d9c11b1522997	f
+block.minecraft.calibrated_sculk_sensor	1f4d3664edc6b687	m	kalibrierte Sculk-Sensor
+block.minecraft.campfire	745eab506cc99383	n
+block.minecraft.candle	1779a661ce1dafc7	f
+block.minecraft.candle_cake	bf6e9b51d1593204	m
+block.minecraft.carrots	af8a711b0e3bf772	pl
+block.minecraft.cartography_table	9f8ec41970959662	m
+block.minecraft.carved_pumpkin	4db30cbd8ef0dcc6	m	geschnitzte Kürbis
+block.minecraft.cauldron	c81eccaf20934088	m
+block.minecraft.cave_air	0158932cbb43e8a7	f
+block.minecraft.cave_vines	c7cd02ab1314fe11	pl
+block.minecraft.cave_vines_plant	cd0c65604e244c3f	f
+block.minecraft.chain	e8dd439fa94cfa26	f
+block.minecraft.chain_command_block	2153d6e790137cdf	m
+block.minecraft.cherry_button	96c25a12c03d9aec	m
+block.minecraft.cherry_door	90ac04ff442bf47a	f
+block.minecraft.cherry_fence	95f9d5a2e0836876	m
+block.minecraft.cherry_fence_gate	c3920e1d668fd34e	n
+block.minecraft.cherry_hanging_sign	9be071d1623be2ad	n
+block.minecraft.cherry_leaves	0d5144738ea1e596	n
+block.minecraft.cherry_log	bd949aa4af1b6dfc	m
+block.minecraft.cherry_planks	f87bbaedf4fcc0ce	pl
+block.minecraft.cherry_pressure_plate	0721ebf9f74cabbb	f
+block.minecraft.cherry_sapling	4672181417770c3a	m
+block.minecraft.cherry_shelf	903ae70079f9934a	n
+block.minecraft.cherry_sign	6b72d596c997f09d	n
+block.minecraft.cherry_slab	80f300ec5bfb54ae	f
+block.minecraft.cherry_stairs	02886d9f500a0e46	f
+block.minecraft.cherry_trapdoor	8b3f66e8c8ef875a	f
+block.minecraft.cherry_wall_hanging_sign	ba8981d0fed34ac8	n
+block.minecraft.cherry_wall_sign	0bfae860045108d1	n
+block.minecraft.cherry_wood	e3f187da8bcb243b	n
+block.minecraft.chest	9fefafee0f7f3f88	f
+block.minecraft.chipped_anvil	90a087cc56b20923	m	angeschlagene Amboss
+block.minecraft.chiseled_bookshelf	89f643573850aa6a	n	gearbeitete Bücherregal
+block.minecraft.chiseled_cinnabar	d05a902efbb27a76	m	gemeißelte Zinnober
+block.minecraft.chiseled_copper	72b8f5ed1a8d8cf9	m	gemeißelte Kupferblock
+block.minecraft.chiseled_deepslate	7b9de9e1e2061c86	m	gemeißelte Tiefenschiefer
+block.minecraft.chiseled_nether_bricks	13cb411f946f9bc7	pl	gemeißelten Netherziegel
+block.minecraft.chiseled_packed_ice	0a987f4b02412f05	n	gemeißelte Packeis
+block.minecraft.chiseled_polished_blackstone	d46fc428d8b160dc	m	gemeißelte polierte Schwarzstein
+block.minecraft.chiseled_quartz_block	eddb0fcd7ce51c81	m	gemeißelte Quarzblock
+block.minecraft.chiseled_red_sandstone	d949b51c79820280	m	gemeißelte rote Sandstein
+block.minecraft.chiseled_resin_bricks	adad0fabccdfc253	pl	gemeißelten Harzziegel
+block.minecraft.chiseled_sandstone	20a16e8637251e7e	m	gemeißelte Sandstein
+block.minecraft.chiseled_soulshale	6cfb9ec5e956fade	m	gemeißelte Seelenfels
+block.minecraft.chiseled_stone_bricks	efc54023f02769e1	pl	gemeißelten Steinziegel
+block.minecraft.chiseled_sulfur	b3bb692e36ac5b30	m	gemeißelte Schwefel
+block.minecraft.chiseled_tuff	6cd135c672f9521d	m	gemeißelte Tuffstein
+block.minecraft.chiseled_tuff_bricks	dd4e40feac3bb0a6	pl	gemeißelten Tuffsteinziegel
+block.minecraft.chorus_flower	4961e9d4140c6e1c	f
+block.minecraft.chorus_plant	08fa5469595de0a5	f
+block.minecraft.cinnabar	a8ad634cf239e2dc	m
+block.minecraft.cinnabar_brick_slab	047a46a7b3d2882f	f
+block.minecraft.cinnabar_brick_stairs	233516a090855217	f
+block.minecraft.cinnabar_brick_wall	ae7d63507e849d43	f
+block.minecraft.cinnabar_bricks	99a24624631f418b	pl
+block.minecraft.cinnabar_slab	97648e9c4c3390ce	f
+block.minecraft.cinnabar_stairs	16cbabdc8f61e20c	f
+block.minecraft.cinnabar_wall	86fc07f1df4216fd	f
+block.minecraft.clay	d7bb53dca2ae574b	m
+block.minecraft.closed_eyeblossom	10800baf4495c2d1	f	geschlossene Augenblüte
+block.minecraft.coal_block	3310e8d40fd5b265	m
+block.minecraft.coal_ore	92233634e6ac3e4e	f
+block.minecraft.coarse_dirt	073d00a1e8db3daf	f	grobe Erde
+block.minecraft.cobbled_deepslate	3a712722ed39d90c	m
+block.minecraft.cobbled_deepslate_slab	1897c1688e4e4297	f
+block.minecraft.cobbled_deepslate_stairs	b50f962b39e324e2	f
+block.minecraft.cobbled_deepslate_wall	4247bae20b6f61f3	f
+block.minecraft.cobblestone	294dda818cea3347	m
+block.minecraft.cobblestone_slab	8efab6d395458133	f
+block.minecraft.cobblestone_stairs	76a124c072d14e52	f
+block.minecraft.cobblestone_wall	87274f78de44e3a2	f
+block.minecraft.cobweb	de729c7a33475087	n
+block.minecraft.cocoa	74d2a945a88e3618	m
+block.minecraft.command_block	dec2c908675b4820	m
+block.minecraft.comparator	593d942938e472d2	m
+block.minecraft.composter	4a988735b99e32c9	m
+block.minecraft.conduit	d1ebdbf466a86d93	m
+block.minecraft.copper_bars	2f3875d8bf0df4b8	n
+block.minecraft.copper_block	179710d28972bd70	m
+block.minecraft.copper_bulb	caf675724ad28202	f
+block.minecraft.copper_chain	9d8e40856967eb6c	f
+block.minecraft.copper_chest	ca5ee31d8bc350d9	f
+block.minecraft.copper_door	a525589ad60c25b2	f
+block.minecraft.copper_golem_statue	e18ac2fad90a09d9	f
+block.minecraft.copper_grate	0c58dfabc20946ce	m
+block.minecraft.copper_lantern	bf3db192343fb162	f
+block.minecraft.copper_ore	1a7905c64674f0e0	n
+block.minecraft.copper_torch	b8fef2ca8bfc27a5	f
+block.minecraft.copper_trapdoor	537dcdcfd0b4478e	f
+block.minecraft.copper_wall_torch	0270570b760d9b62	f
+block.minecraft.cornflower	1575cb1f2f080212	f
+block.minecraft.cracked_deepslate_bricks	1ad9329e56299d4e	pl	rissigen Tiefenschieferziegel
+block.minecraft.cracked_deepslate_tiles	6269cca9942414db	pl	rissigen Tiefenschieferfliesen
+block.minecraft.cracked_nether_bricks	a7f33adaa964d384	pl	rissigen Netherziegel
+block.minecraft.cracked_polished_blackstone_bricks	cbb5889262e32f82	pl	rissigen polierten Schwarzsteinziegel
+block.minecraft.cracked_stone_bricks	8dd5df9f1051f3cc	pl	rissigen Steinziegel
+block.minecraft.crafter	a0379a348f83c3aa	m
+block.minecraft.crafting_table	a16db3836787eb01	f
+block.minecraft.creaking_heart	6dc1e69a3bf35f8a	n
+block.minecraft.creeper_head	f4742336fdaa6d69	m
+block.minecraft.creeper_wall_head	aa5a705b839e970c	m
+block.minecraft.crimson_button	0cdccdba473ebba6	m
+block.minecraft.crimson_door	696e863425cce01c	f
+block.minecraft.crimson_fence	dd60429776d6c9ae	m
+block.minecraft.crimson_fence_gate	a6eac2e3f5687496	n
+block.minecraft.crimson_fungus	8ac7c4417bcc781b	m
+block.minecraft.crimson_hanging_sign	5b0fc399df83fc11	n
+block.minecraft.crimson_hyphae	e26f153e3eacb44e	pl
+block.minecraft.crimson_planks	a824c59da08d1440	pl
+block.minecraft.crimson_pressure_plate	045f3822e981b9db	f
+block.minecraft.crimson_roots	6c3b4ffa0e5bbe5d	pl
+block.minecraft.crimson_shelf	057a19e8f5b6fcf8	n
+block.minecraft.crimson_sign	23b7bf0706899503	n
+block.minecraft.crimson_slab	0d3c93420f4137ad	f
+block.minecraft.crimson_stairs	7740166404f6fdbd	f
+block.minecraft.crimson_stem	b71b219fb98fea75	m
+block.minecraft.crimson_trapdoor	ce2328136b6f5807	f
+block.minecraft.crimson_wall_hanging_sign	1cd9721ae5509f28	n
+block.minecraft.crimson_wall_sign	205e05845a26411e	n
+block.minecraft.crying_obsidian	15e2484c4b93da32	m	weinende Obsidian
+block.minecraft.cut_copper	53efd717d4a17029	m	geschnittene Kupferblock
+block.minecraft.cut_copper_slab	c6737451a75cfc3a	f	geschnittene Kupferstufe
+block.minecraft.cut_copper_stairs	19682668e5069739	f	geschnittene Kupfertreppe
+block.minecraft.cut_red_sandstone	23de2bccf825d61b	m	geschnittene rote Sandstein
+block.minecraft.cut_red_sandstone_slab	ef5f4da9c12d933f	f	geschnittene rote Sandsteinstufe
+block.minecraft.cut_sandstone	f0cd428d6b440fac	m	geschnittene Sandstein
+block.minecraft.cut_sandstone_slab	0df4e2a6ee5a8eef	f	geschnittene Sandsteinstufe
+block.minecraft.cyan_banner	32fa2037aebfede5	n	türkise Banner
+block.minecraft.cyan_bed	8a3fd40202e01e53	n	türkise Bett
+block.minecraft.cyan_candle	7cb53cbb720774ea	f	türkise Kerze
+block.minecraft.cyan_candle_cake	371b8f11f17e5e21	m
+block.minecraft.cyan_carpet	a35a67b5b3d4aeb8	m	türkise Teppich
+block.minecraft.cyan_concrete	8eff431c84ea25e4	m	türkise Beton
+block.minecraft.cyan_concrete_powder	6ad5104abf728823	m	türkise Trockenbeton
+block.minecraft.cyan_concrete_slab	acb684a97c7d4f1c	f	türkise Betonstufe
+block.minecraft.cyan_concrete_stairs	4c0886d5b2bb2583	f	türkise Betontreppe
+block.minecraft.cyan_glazed_terracotta	b8a57be97ac0b9ef	f	türkise glasierte Keramik
+block.minecraft.cyan_shulker_box	495a6704a616ef07	f	türkise Shulker-Kiste
+block.minecraft.cyan_stained_glass	0e1a8bfd316a40a9	n	türkise Glas
+block.minecraft.cyan_stained_glass_pane	bf83f41f76c3ac66	f	türkise Glasscheibe
+block.minecraft.cyan_terracotta	aaca84c2acbccf17	f	türkise Keramik
+block.minecraft.cyan_wool	15f58fcdc5236ba3	f	türkise Wolle
+block.minecraft.cyan_wool_slab	972c6e790c0174ae	f	türkise Wollstufe
+block.minecraft.cyan_wool_stairs	0522371e6362decb	f	türkise Wolltreppe
+block.minecraft.damaged_anvil	5f3d0aa627671e44	m	beschädigte Amboss
+block.minecraft.dandelion	40f249cb7a9e0d2e	m
+block.minecraft.dark_oak_button	93f933a9c6644966	m
+block.minecraft.dark_oak_door	90a2913bf06aa2a8	f
+block.minecraft.dark_oak_fence	ee2d4a8d72fcbc43	m
+block.minecraft.dark_oak_fence_gate	bb0702b527d713f7	n
+block.minecraft.dark_oak_hanging_sign	719e536bb66a0ab2	n
+block.minecraft.dark_oak_leaves	39d98d8ab1c18aa2	n
+block.minecraft.dark_oak_log	3789edc5f65cbb62	m
+block.minecraft.dark_oak_planks	6f4438cb202c85b8	pl
+block.minecraft.dark_oak_pressure_plate	6a581f29c3c82eee	f
+block.minecraft.dark_oak_sapling	b7773be49c7b028b	m
+block.minecraft.dark_oak_shelf	46b5619fd6c43eae	n
+block.minecraft.dark_oak_sign	b8cc8666279f514e	n
+block.minecraft.dark_oak_slab	97f4c238ee84e3e7	f
+block.minecraft.dark_oak_stairs	d35d24c6459ba620	f
+block.minecraft.dark_oak_trapdoor	fd5914f5a0eaa38b	f
+block.minecraft.dark_oak_wall_hanging_sign	092c94d719656b3e	n
+block.minecraft.dark_oak_wall_sign	055d2c2b2b8f89bd	n
+block.minecraft.dark_oak_wood	d59b8986658ee9b4	n
+block.minecraft.dark_prismarine	88b48709058cc5f3	m	dunkle Prismarin
+block.minecraft.dark_prismarine_slab	a1432be99baa6406	f	dunkle Prismarinstufe
+block.minecraft.dark_prismarine_stairs	b6214bd791459ed8	f	dunkle Prismarintreppe
+block.minecraft.daylight_detector	5633f9a164977062	m
+block.minecraft.dead_brain_coral	5506044b41511ae7	f	abgestorbene Hirnkoralle
+block.minecraft.dead_brain_coral_block	3fe90de267ab0da0	m	abgestorbene Hirnkorallenblock
+block.minecraft.dead_brain_coral_fan	b7617aa6a4a2f036	m	abgestorbene Hirnkorallenfächer
+block.minecraft.dead_brain_coral_wall_fan	39e960c53b901db7	m	abgestorbene Hirnkorallenwandfächer
+block.minecraft.dead_bubble_coral	6dc646448f15c81c	f	abgestorbene Blasenkoralle
+block.minecraft.dead_bubble_coral_block	f58c5b47de25c27f	m	abgestorbene Blasenkorallenblock
+block.minecraft.dead_bubble_coral_fan	36365a2306851ce5	m	abgestorbene Blasenkorallenfächer
+block.minecraft.dead_bubble_coral_wall_fan	1e4daf94d4488996	m	abgestorbene Blasenkorallenwandfächer
+block.minecraft.dead_bush	b7a82fa80b29a76c	m	tote Busch
+block.minecraft.dead_fire_coral	b7ec9b14ba53e7ec	f	abgestorbene Feuerkoralle
+block.minecraft.dead_fire_coral_block	7a50eb876f5cb6c9	m	abgestorbene Feuerkorallenblock
+block.minecraft.dead_fire_coral_fan	ad4c066b7eb475ec	m	abgestorbene Feuerkorallenfächer
+block.minecraft.dead_fire_coral_wall_fan	ff40e126b7ecffb3	m	abgestorbene Feuerkorallenwandfächer
+block.minecraft.dead_horn_coral	6cdb16fca66b92e7	f	abgestorbene Geweihkoralle
+block.minecraft.dead_horn_coral_block	fe01064e7278decc	m	abgestorbene Geweihkorallenblock
+block.minecraft.dead_horn_coral_fan	e13165cb9ac7674f	m	abgestorbene Geweihkorallenfächer
+block.minecraft.dead_horn_coral_wall_fan	9b2266ed0199d319	m	abgestorbene Geweihkorallenwandfächer
+block.minecraft.dead_tube_coral	a4f2496880272d88	f	abgestorbene Orgelkoralle
+block.minecraft.dead_tube_coral_block	d40333daf359804a	m	abgestorbene Orgelkorallenblock
+block.minecraft.dead_tube_coral_fan	0bbc0ff19f45e9db	m	abgestorbene Orgelkorallenfächer
+block.minecraft.dead_tube_coral_wall_fan	8ace42cf016736b9	m	abgestorbene Orgelkorallenwandfächer
+block.minecraft.decorated_pot	642421b5d6571e63	m	verzierte Krug
+block.minecraft.deepslate	1f38d4258f28472f	m
+block.minecraft.deepslate_brick_slab	3b7cecd971153862	f
+block.minecraft.deepslate_brick_stairs	78b028b8e3808dc7	f
+block.minecraft.deepslate_brick_wall	82ab54c1370495ec	f
+block.minecraft.deepslate_bricks	8157cfe8d0a68e19	pl
+block.minecraft.deepslate_coal_ore	41286641f4132ad1	f
+block.minecraft.deepslate_copper_ore	b835fed975f41d79	n
+block.minecraft.deepslate_diamond_ore	3d120ec4a51c9805	n
+block.minecraft.deepslate_emerald_ore	4c7a235be07419a9	n
+block.minecraft.deepslate_gold_ore	b898e5fbd6ed01c0	n
+block.minecraft.deepslate_iron_ore	b91665017f61a9b3	n
+block.minecraft.deepslate_lapis_ore	fb6cb94522c5b048	n
+block.minecraft.deepslate_redstone_ore	a771ed31bc2cf639	n
+block.minecraft.deepslate_tile_slab	19e9daabf4f4f36d	f
+block.minecraft.deepslate_tile_stairs	159ea952d788d839	f
+block.minecraft.deepslate_tile_wall	de4ee079e34d08fb	f
+block.minecraft.deepslate_tiles	9a9ec64c82afbab1	pl
+block.minecraft.detector_rail	26ea19a0728fa3e8	f
+block.minecraft.diamond_block	1663830aba4d1b4c	m
+block.minecraft.diamond_ore	9a9ea36cd94ce2a1	n
+block.minecraft.diorite	bf70956558bbf1eb	m
+block.minecraft.diorite_slab	7a51df3dbd5e5066	f
+block.minecraft.diorite_stairs	dd9f9ac0ab1b7107	f
+block.minecraft.diorite_wall	2b1db87b8183376f	f
+block.minecraft.dirt	3c9fca9c07f7edeb	f
+block.minecraft.dirt_path	15a0faf63db35822	m
+block.minecraft.dispenser	3695df8bf15297e1	m
+block.minecraft.dragon_egg	67155892a9de242b	n
+block.minecraft.dragon_head	b1a3563237a7136b	m
+block.minecraft.dragon_wall_head	4723b61d1f18f9ea	m
+block.minecraft.dried_ghast	72a76dc5bdffa98f	m	ausgetrocknete Ghast
+block.minecraft.dried_kelp_block	04d73d8af74b8ca3	m	getrocknete Seetangblock
+block.minecraft.dripstone_block	bf70c8534824bf3f	m
+block.minecraft.dropper	dbd70982eab31f5f	m
+block.minecraft.emerald_block	b410d14de8fe0b56	m
+block.minecraft.emerald_ore	5bca101a86d90e25	n
+block.minecraft.enchanting_table	b2bb36fe8984f04c	m
+block.minecraft.end_gateway	ff02691705a44a8f	n
+block.minecraft.end_portal	362120476caaaf1c	n
+block.minecraft.end_portal_frame	3457ffc61f526e36	m
+block.minecraft.end_rod	b46a90107ac36aa8	m
+block.minecraft.end_stone	2123f2771a3e4c38	m
+block.minecraft.end_stone_brick_slab	11859d1191a15277	f
+block.minecraft.end_stone_brick_stairs	5be11756eae6341d	f
+block.minecraft.end_stone_brick_wall	4c86d7edf2fef6bb	f
+block.minecraft.end_stone_bricks	e5937793b7131002	pl
+block.minecraft.ender_chest	aa6b1d0df04dc906	f
+block.minecraft.exposed_chiseled_copper	9aceeafdec38e5e9	m	angelaufene gemeißelte Kupferblock
+block.minecraft.exposed_copper	315e8ededee7bc39	m	angelaufene Kupferblock
+block.minecraft.exposed_copper_bars	27b08d21e4e5861b	n	angelaufene Kupfergitter
+block.minecraft.exposed_copper_bulb	75751b49dd15bdca	f	angelaufene Kupferleuchte
+block.minecraft.exposed_copper_chain	a2b9ccb0cca72b19	f	angelaufene Kupferkette
+block.minecraft.exposed_copper_chest	4434d55e49eafe17	f	angelaufene Kupfertruhe
+block.minecraft.exposed_copper_door	e38a24fb15402c02	f	angelaufene Kupfertür
+block.minecraft.exposed_copper_golem_statue	65bae1b550458e38	f	angelaufene Kupfergolemstatue
+block.minecraft.exposed_copper_grate	61059f49d758e60d	m	angelaufene Kupferrost
+block.minecraft.exposed_copper_lantern	e08f241f3f96e15e	f	angelaufene Kupferlaterne
+block.minecraft.exposed_copper_trapdoor	f2dff56f88841396	f	angelaufene Kupferfalltür
+block.minecraft.exposed_cut_copper	6d9d29a0b6f1c669	m	angelaufene geschnittene Kupferblock
+block.minecraft.exposed_cut_copper_slab	2de7f47a6e91e0b0	f	angelaufene geschnittene Kupferstufe
+block.minecraft.exposed_cut_copper_stairs	d5c3b06fc935fced	f	angelaufene geschnittene Kupfertreppe
+block.minecraft.exposed_lightning_rod	c1bef73de5194e44	m	angelaufene Blitzableiter
+block.minecraft.farmland	449ce4ab999d5952	m
+block.minecraft.fern	707eb6a827c9c4a4	m
+block.minecraft.fire	a191067c05e3e891	n
+block.minecraft.fire_coral	321627b0e7541c87	f
+block.minecraft.fire_coral_block	54fa48d34ee095bc	m
+block.minecraft.fire_coral_fan	e119872ed3cc20b4	m
+block.minecraft.fire_coral_wall_fan	36e9e5ee576c2c1b	m
+block.minecraft.firefly_bush	f0ca2937916f13b6	m
+block.minecraft.fletching_table	b8772a01dc6ca6c9	m
+block.minecraft.flower_pot	2d45bc761a4d9f5b	m
+block.minecraft.flowering_azalea	4cb49e8753495875	f	blühende Azalee
+block.minecraft.flowering_azalea_leaves	68dfa1c094e57e46	n	blühende Azaleenlaub
+block.minecraft.frogspawn	b269498e504b556c	m
+block.minecraft.frosted_ice	c79dff94313f874b	n
+block.minecraft.furnace	a21c8cef86cd1075	m
+block.minecraft.gilded_blackstone	ae00e259b1d66d06	m	golddurchzogene Schwarzstein
+block.minecraft.glass	861980b7b5d39205	n
+block.minecraft.glass_pane	a32f1f562672830f	f
+block.minecraft.glow_lichen	033c9fb84a841b74	f
+block.minecraft.glowstone	2425ce0c9ce7363a	m
+block.minecraft.gold_block	05372cb3fa2bf4af	m
+block.minecraft.gold_ore	d1e8600008e8fefd	n
+block.minecraft.golden_dandelion	f7de8ee98adb0300	m	goldene Löwenzahn
+block.minecraft.granite	f9d9271f6d1ac100	m
+block.minecraft.granite_slab	2aa07f895beee346	f
+block.minecraft.granite_stairs	562f44fe184effe6	f
+block.minecraft.granite_wall	a2302415bb34f6fb	f
+block.minecraft.grass	9615231ee62973e2	n
+block.minecraft.grass_block	036a1cdf8dafa119	m
+block.minecraft.gravel	7cf84b391612a782	m
+block.minecraft.gray_banner	0be02528785ca545	n	graue Banner
+block.minecraft.gray_bed	ec6bdf58eab62069	n	graue Bett
+block.minecraft.gray_candle	40b8260191faa8af	f	graue Kerze
+block.minecraft.gray_candle_cake	29d9b3eb21291a33	m
+block.minecraft.gray_carpet	ed6dbfe1d36744ca	m	graue Teppich
+block.minecraft.gray_concrete	69cb0f54d888021b	m	graue Beton
+block.minecraft.gray_concrete_powder	b39209186170a308	m	graue Trockenbeton
+block.minecraft.gray_concrete_slab	07d2adc9cc997773	f	graue Betonstufe
+block.minecraft.gray_concrete_stairs	e6a25151f15e6fe3	f	graue Betontreppe
+block.minecraft.gray_glazed_terracotta	a936fae3abea276e	f	graue glasierte Keramik
+block.minecraft.gray_shulker_box	989284906ccdda9c	f	graue Shulker-Kiste
+block.minecraft.gray_stained_glass	72cc05847670421a	n	graue Glas
+block.minecraft.gray_stained_glass_pane	0535c5144028ae75	f	graue Glasscheibe
+block.minecraft.gray_terracotta	a5b7004394fed01e	f	graue Keramik
+block.minecraft.gray_wool	9cec2fbd5a8b1353	f	graue Wolle
+block.minecraft.gray_wool_slab	88781ae49f9e1acb	f	graue Wollstufe
+block.minecraft.gray_wool_stairs	0826135a004bb323	f	graue Wolltreppe
+block.minecraft.green_banner	b91621d47e664b93	n	grüne Banner
+block.minecraft.green_bed	de268e7c3f115ca3	n	grüne Bett
+block.minecraft.green_candle	9dab169d5fbf8264	f	grüne Kerze
+block.minecraft.green_candle_cake	a59add90211fb0b3	m
+block.minecraft.green_carpet	c3b1a906a10da8b7	m	grüne Teppich
+block.minecraft.green_concrete	affb694fde018e68	m	grüne Beton
+block.minecraft.green_concrete_powder	a9f6d4d745cb008a	m	grüne Trockenbeton
+block.minecraft.green_concrete_slab	4a680cae8d6d2dd2	f	grüne Betonstufe
+block.minecraft.green_concrete_stairs	0ceced174a88cede	f	grüne Betontreppe
+block.minecraft.green_glazed_terracotta	1cc50c6dd8c5ddeb	f	grüne glasierte Keramik
+block.minecraft.green_shulker_box	0912bc37fc50abf5	f	grüne Shulker-Kiste
+block.minecraft.green_stained_glass	a59a58d7d6045041	n	grüne Glas
+block.minecraft.green_stained_glass_pane	08a3be1bb12dea27	f	grüne Glasscheibe
+block.minecraft.green_terracotta	c162e94414a1889a	f	grüne Keramik
+block.minecraft.green_wool	2733442e4bd36979	f	grüne Wolle
+block.minecraft.green_wool_slab	69ebaeb81e57eba0	f	grüne Wollstufe
+block.minecraft.green_wool_stairs	ae95cf3916b067c4	f	grüne Wolltreppe
+block.minecraft.grindstone	a0bee65e79e29c26	m
+block.minecraft.hanging_roots	493926bb4694d62f	pl	hängenden Wurzeln
+block.minecraft.hay_block	d1514fec5447c547	m
+block.minecraft.heavy_core	df97a01312ed73f7	m	schwere Kern
+block.minecraft.heavy_weighted_pressure_plate	7d037ef156816bfd	f
+block.minecraft.honey_block	19970a310f7ab6f3	m
+block.minecraft.honeycomb_block	295eb87fd5817e46	m
+block.minecraft.hopper	0c1a8f0089352af1	m
+block.minecraft.horn_coral	fdb4a4a2045770d2	f
+block.minecraft.horn_coral_block	bef67ec2d77afee0	m
+block.minecraft.horn_coral_fan	78f8cc842bcdc56b	m
+block.minecraft.horn_coral_wall_fan	98fdb2ef62029e6b	m
+block.minecraft.ice	257a1a2e4d6f8929	n
+block.minecraft.ice_crystal	545f4ee89bf2f6d2	m
+block.minecraft.icicle	13f2353daaa56f92	m
+block.minecraft.infested_chiseled_stone_bricks	e337f02908049f68	pl	befallenen gemeißelten Steinziegel
+block.minecraft.infested_cobblestone	56350eb2b640b6e9	m	befallene Bruchstein
+block.minecraft.infested_cracked_stone_bricks	8ee73681cc0c80eb	pl	befallenen rissigen Steinziegel
+block.minecraft.infested_deepslate	531b066732244799	m	befallene Tiefenschiefer
+block.minecraft.infested_mossy_stone_bricks	061451e6bbfff424	pl	befallenen bemoosten Steinziegel
+block.minecraft.infested_stone	52f0ffb82ab90f3f	m	befallene Stein
+block.minecraft.infested_stone_bricks	83a77cb2eb24d221	pl	befallenen Steinziegel
+block.minecraft.iron_bars	433f138d831869d8	n
+block.minecraft.iron_block	c093219f3a81298d	m
+block.minecraft.iron_chain	d273a6e1e30e4d8e	f
+block.minecraft.iron_door	8ddae3cc01226027	f
+block.minecraft.iron_ore	2a5fa683e8c19edd	n
+block.minecraft.iron_trapdoor	6d9b4a8b04e2f0c3	f
+block.minecraft.jack_o_lantern	ab02af78586dbdef	f
+block.minecraft.jigsaw	456f6ed14963a75d	m
+block.minecraft.jukebox	e8d7c3dc760e7451	m
+block.minecraft.jungle_button	ac76f9aefef129a0	m
+block.minecraft.jungle_door	feab1af1c79379a8	f
+block.minecraft.jungle_fence	e97e543ed509e7ef	m
+block.minecraft.jungle_fence_gate	2d43b7a48d14d9e5	n
+block.minecraft.jungle_hanging_sign	1b714fe9a0004d89	n
+block.minecraft.jungle_leaves	208851d110c1c345	n
+block.minecraft.jungle_log	0e31e2a8feac0bb7	m
+block.minecraft.jungle_planks	e6d2dc4290ef54c3	pl
+block.minecraft.jungle_pressure_plate	20273b1fd590e0c1	f
+block.minecraft.jungle_sapling	83982b6e58b2599b	m
+block.minecraft.jungle_shelf	4d306c56222674fa	n
+block.minecraft.jungle_sign	d4db4e787ef09c36	n
+block.minecraft.jungle_slab	759a9629a7c54c8e	f
+block.minecraft.jungle_stairs	a231fefad8948863	f
+block.minecraft.jungle_trapdoor	9872b211c28048ca	f
+block.minecraft.jungle_wall_hanging_sign	10c772a80883ca8f	n
+block.minecraft.jungle_wall_sign	7d9da2d7a6280280	n
+block.minecraft.jungle_wood	b32a547e2ebc481b	n
+block.minecraft.kelp	12b3e32b1ca8bf3c	m
+block.minecraft.kelp_plant	d1402fb84f9cca28	m
+block.minecraft.ladder	22fd4db0e3cde426	f
+block.minecraft.lantern	5a3db38fa309efc7	f
+block.minecraft.lapis_block	6af0f4705ea2446b	m
+block.minecraft.lapis_ore	8909a89f10a51636	n
+block.minecraft.large_amethyst_bud	2461cfe3aae753bd	f	große Amethystknospe
+block.minecraft.large_fern	fd374ae959ecfa24	m	große Farn
+block.minecraft.lava	09541df867b71f0f	f
+block.minecraft.lava_cauldron	e5fb813ac1ada4c0	m
+block.minecraft.leaf_litter	99cebc1e73e25d99	m
+block.minecraft.lectern	88ebbd708e154dd2	n
+block.minecraft.lever	660d4b250a2948dd	m
+block.minecraft.light	48c8877ed799e62d	m
+block.minecraft.light_blue_banner	fd285143bd82f1c5	n	hellblaue Banner
+block.minecraft.light_blue_bed	072dd7eaedf2d3ac	n	hellblaue Bett
+block.minecraft.light_blue_candle	88980f54650e730a	f	hellblaue Kerze
+block.minecraft.light_blue_candle_cake	ad27fefa87e09aeb	m
+block.minecraft.light_blue_carpet	109987765bcf5095	m	hellblaue Teppich
+block.minecraft.light_blue_concrete	b2ed97329612765c	m	hellblaue Beton
+block.minecraft.light_blue_concrete_powder	ab253c53bff3017b	m	hellblaue Trockenbeton
+block.minecraft.light_blue_concrete_slab	d588c7f19230eb7a	f	hellblaue Betonstufe
+block.minecraft.light_blue_concrete_stairs	2216523e539ed168	f	hellblaue Betontreppe
+block.minecraft.light_blue_glazed_terracotta	55c7f49ba74fb485	f	hellblaue glasierte Keramik
+block.minecraft.light_blue_shulker_box	aa0c7cd7b39085ed	f	hellblaue Shulker-Kiste
+block.minecraft.light_blue_stained_glass	cbf584a0a3383a96	n	hellblaue Glas
+block.minecraft.light_blue_stained_glass_pane	b01c7bf704dfede4	f	hellblaue Glasscheibe
+block.minecraft.light_blue_terracotta	d6c0b28e8d1221b9	f	hellblaue Keramik
+block.minecraft.light_blue_wool	0443b7f4d77b973c	f	hellblaue Wolle
+block.minecraft.light_blue_wool_slab	062c367b3157bf40	f	hellblaue Wollstufe
+block.minecraft.light_blue_wool_stairs	ba0ba378377e2d9d	f	hellblaue Wolltreppe
+block.minecraft.light_gray_banner	1cc93d67386f95a6	n	hellgraue Banner
+block.minecraft.light_gray_bed	bb2e4d16102ec9ac	n	hellgraue Bett
+block.minecraft.light_gray_candle	e1e7ac0097c42451	f	hellgraue Kerze
+block.minecraft.light_gray_candle_cake	3cfde940048587a9	m
+block.minecraft.light_gray_carpet	e248ff588508558d	m	hellgraue Teppich
+block.minecraft.light_gray_concrete	1b63a7a69314ac1b	m	hellgraue Beton
+block.minecraft.light_gray_concrete_powder	afdd6a6929a45321	m	hellgraue Trockenbeton
+block.minecraft.light_gray_concrete_slab	45f254e9f5a9e3ca	f	hellgraue Betonstufe
+block.minecraft.light_gray_concrete_stairs	175783455f729dcb	f	hellgraue Betontreppe
+block.minecraft.light_gray_glazed_terracotta	d22ca8088cc02922	f	hellgraue glasierte Keramik
+block.minecraft.light_gray_shulker_box	be3e6edd056ad05a	f	hellgraue Shulker-Kiste
+block.minecraft.light_gray_stained_glass	534683db70ee5f65	n	hellgraue Glas
+block.minecraft.light_gray_stained_glass_pane	ce9496bedfd8610b	f	hellgraue Glasscheibe
+block.minecraft.light_gray_terracotta	53991e8de198c420	f	hellgraue Keramik
+block.minecraft.light_gray_wool	f47297d273934eb2	f	hellgraue Wolle
+block.minecraft.light_gray_wool_slab	79343f347bc122fe	f	hellgraue Wollstufe
+block.minecraft.light_gray_wool_stairs	aeddc1423e53f2d2	f	hellgraue Wolltreppe
+block.minecraft.light_weighted_pressure_plate	62d354b893e21d3b	f
+block.minecraft.lightning_rod	6e377ccc5b85ba61	m
+block.minecraft.lilac	9953982f58c76b83	m
+block.minecraft.lily_of_the_valley	1cd1f89f08d65042	n
+block.minecraft.lily_pad	f7434e261bcf4dd9	n
+block.minecraft.lime_banner	39615310facacf72	n	hellgrüne Banner
+block.minecraft.lime_bed	6a33af285be198ac	n	hellgrüne Bett
+block.minecraft.lime_candle	846631a6e1540a3d	f	hellgrüne Kerze
+block.minecraft.lime_candle_cake	245beaf7da91fea5	m
+block.minecraft.lime_carpet	fd3b6ea8670000aa	m	hellgrüne Teppich
+block.minecraft.lime_concrete	d875cf8e6fc63e34	m	hellgrüne Beton
+block.minecraft.lime_concrete_powder	3f8fddd2c4d38b8b	m	hellgrüne Trockenbeton
+block.minecraft.lime_concrete_slab	ef7b9f721ae957e6	f	hellgrüne Betonstufe
+block.minecraft.lime_concrete_stairs	6b37e42ce9568eba	f	hellgrüne Betontreppe
+block.minecraft.lime_glazed_terracotta	97a5b9de4ae2b081	f	hellgrüne glasierte Keramik
+block.minecraft.lime_shulker_box	2441cc22b3fafd84	f	hellgrüne Shulker-Kiste
+block.minecraft.lime_stained_glass	e749e56b42b08236	n	hellgrüne Glas
+block.minecraft.lime_stained_glass_pane	b7a50bccc60a8438	f	hellgrüne Glasscheibe
+block.minecraft.lime_terracotta	e30b9c319cd84630	f	hellgrüne Keramik
+block.minecraft.lime_wool	c88cbf3313d8c116	f	hellgrüne Wolle
+block.minecraft.lime_wool_slab	7962e6cf3f2d0091	f	hellgrüne Wollstufe
+block.minecraft.lime_wool_stairs	df965eabd7baccfe	f	hellgrüne Wolltreppe
+block.minecraft.lodestone	63e9ddade23112d4	m
+block.minecraft.loom	8a17cdc020a5f462	m
+block.minecraft.magenta_banner	9600b4e51f50a138	n	magenta Banner
+block.minecraft.magenta_bed	a28d6912d6522858	n	magenta Bett
+block.minecraft.magenta_candle	6b6ca26b535ae455	f	magenta Kerze
+block.minecraft.magenta_candle_cake	8abd5c16d6835134	m
+block.minecraft.magenta_carpet	20ff60c3ea36127b	m	magenta Teppich
+block.minecraft.magenta_concrete	4dce16789117cd94	m	magenta Beton
+block.minecraft.magenta_concrete_powder	91b495dde45ba054	m	magenta Trockenbeton
+block.minecraft.magenta_concrete_slab	8373848c16dd6950	f	magenta Betonstufe
+block.minecraft.magenta_concrete_stairs	b59251e463fe2327	f	magenta Betontreppe
+block.minecraft.magenta_glazed_terracotta	e5a9a331792b8f0a	f	magenta glasierte Keramik
+block.minecraft.magenta_shulker_box	e2363d415219df68	f	magenta Shulker-Kiste
+block.minecraft.magenta_stained_glass	8ba6995d9ded2f82	n	magenta Glas
+block.minecraft.magenta_stained_glass_pane	1ac0682d1c81c89e	f	magenta Glasscheibe
+block.minecraft.magenta_terracotta	4c3e6f3bbf0d9038	f	magenta Keramik
+block.minecraft.magenta_wool	68a53cce3833c1e1	f	magenta Wolle
+block.minecraft.magenta_wool_slab	6d4c7befc08f9670	f	magenta Wollstufe
+block.minecraft.magenta_wool_stairs	527c74e0473f260e	f	magenta Wolltreppe
+block.minecraft.magma_block	87ad495c90be97ba	m
+block.minecraft.mangrove_button	50f8b3f5006830b1	m
+block.minecraft.mangrove_door	c938ac9ebe032128	f
+block.minecraft.mangrove_fence	20aa51d68b8cbf46	m
+block.minecraft.mangrove_fence_gate	b9fd6e7fae9847bf	n
+block.minecraft.mangrove_hanging_sign	c5b348ea3f7e52fb	n
+block.minecraft.mangrove_leaves	8ef3f076843b1345	n
+block.minecraft.mangrove_log	92ffd51cd51c3c63	m
+block.minecraft.mangrove_planks	fda8cf6238690fe6	pl
+block.minecraft.mangrove_pressure_plate	1dd5f9d96d6d9c47	f
+block.minecraft.mangrove_propagule	80da354aeb05e9ae	m
+block.minecraft.mangrove_roots	a49bea134b94cac0	pl
+block.minecraft.mangrove_shelf	78b6ebc121f94af5	n
+block.minecraft.mangrove_sign	cfbe4771a9356318	n
+block.minecraft.mangrove_slab	a50ebedd132439d2	f
+block.minecraft.mangrove_stairs	bf980c63702c634e	f
+block.minecraft.mangrove_trapdoor	af98ca9c5f982459	f
+block.minecraft.mangrove_wall_hanging_sign	7197dce5b965895d	n
+block.minecraft.mangrove_wall_sign	c7f10bd55b286d45	n
+block.minecraft.mangrove_wood	f738cfc1c2e7d4a2	n
+block.minecraft.medium_amethyst_bud	bf3a79dd96a16d1a	f	mittlere Amethystknospe
+block.minecraft.melon	6e33b0c84b282a98	f
+block.minecraft.melon_stem	a593545881129089	f
+block.minecraft.moss_block	d5ac2b390fd65f7a	m
+block.minecraft.moss_carpet	1529f0ec1d7cc3ab	m
+block.minecraft.mossy_cobblestone	1bb2370ffcb0ce4e	m	bemooste Bruchstein
+block.minecraft.mossy_cobblestone_slab	6bb556f78322c907	f	bemooste Bruchsteinstufe
+block.minecraft.mossy_cobblestone_stairs	5d85b33daad43e40	f	bemooste Bruchsteintreppe
+block.minecraft.mossy_cobblestone_wall	21dd6e6771513eda	f	bemooste Bruchsteinmauer
+block.minecraft.mossy_stone_brick_slab	8342e4b278f4f788	f	bemooste Steinziegelstufe
+block.minecraft.mossy_stone_brick_stairs	0d7b09ee064da770	f	bemooste Steinziegeltreppe
+block.minecraft.mossy_stone_brick_wall	f8014c3dc53128c6	f	bemooste Steinziegelmauer
+block.minecraft.mossy_stone_bricks	b7561197cf4b0645	pl	bemoosten Steinziegel
+block.minecraft.moving_piston	c8aae48e4d0169b8	m	bewegte Block
+block.minecraft.mud	4c13bcc7032e6897	m
+block.minecraft.mud_brick_slab	7cf46893148e8ab8	f
+block.minecraft.mud_brick_stairs	2fbd4aafed9b9648	f
+block.minecraft.mud_brick_wall	4d17d3ab3fec5b7c	f
+block.minecraft.mud_bricks	112d40f8d4826cfb	pl
+block.minecraft.muddy_mangrove_roots	c2576d64ca833420	pl	schlammigen Mangrovenwurzeln
+block.minecraft.mushroom_stem	2d0ac02e4bcc694e	m
+block.minecraft.mycelium	d0a91e452f835c56	n
+block.minecraft.nether_brick_fence	8bd37ff8e3ddd84c	m
+block.minecraft.nether_brick_slab	0652574df1e281ec	f
+block.minecraft.nether_brick_stairs	40ac0ffc30486c10	f
+block.minecraft.nether_brick_wall	fdd6ddec3883cf81	f
+block.minecraft.nether_bricks	ea3adf08faf5d3e0	pl
+block.minecraft.nether_gold_ore	3778fbf0d00a6560	n
+block.minecraft.nether_portal	f1d797e1e5bc2725	n
+block.minecraft.nether_quartz_ore	fc59c2b38ceebe20	n
+block.minecraft.nether_sprouts	e0940256d7a616f1	pl
+block.minecraft.nether_wart	ff9141e6f3d1b523	pl
+block.minecraft.nether_wart_block	ccf804c70a127688	m
+block.minecraft.netherite_block	594eb8b53c4fe2e8	m
+block.minecraft.note_block	7cae4131e2e582f3	m
+block.minecraft.oak_button	ab946603268050be	m
+block.minecraft.oak_door	5d209c5a829ec5da	f
+block.minecraft.oak_fence	25d159e2648921d8	m
+block.minecraft.oak_fence_gate	01532b78c3818bcc	n
+block.minecraft.oak_hanging_sign	cd3d7872be3d4677	n
+block.minecraft.oak_leaves	8023ada05a0aacd1	n
+block.minecraft.oak_log	b4125208b7f32593	m
+block.minecraft.oak_planks	e9be77dbf853a309	pl
+block.minecraft.oak_pressure_plate	a582abc4d1990634	f
+block.minecraft.oak_sapling	d81f728b3f88f936	m
+block.minecraft.oak_shelf	e14284d99a4e71a4	n
+block.minecraft.oak_sign	da57faa00fe724ab	n
+block.minecraft.oak_slab	de91d046ebbb446c	f
+block.minecraft.oak_stairs	3f611f850a877d4e	f
+block.minecraft.oak_trapdoor	b9700908d20c478d	f
+block.minecraft.oak_wall_hanging_sign	571bcea932c5b7db	n
+block.minecraft.oak_wall_sign	d3bfe8ae51ae66dc	n
+block.minecraft.oak_wood	0d63074df5f1c76b	n
+block.minecraft.observer	f7d21d2acdd450ef	m
+block.minecraft.obsidian	9db22d416e293660	m
+block.minecraft.ochre_froglight	571f5f7503d28f36	n	ockerne Froschlicht
+block.minecraft.ominous_banner	4d0488ff474185b2	n	unheilvolle Banner
+block.minecraft.open_eyeblossom	383cdc1cfb4fa6cb	f	geöffnete Augenblüte
+block.minecraft.orange_banner	51aae7e4da25aab3	n	orange Banner
+block.minecraft.orange_bed	a4bffefbf055f906	n	orange Bett
+block.minecraft.orange_candle	d130f5ad731c6746	f	orange Kerze
+block.minecraft.orange_candle_cake	fdad2780ceee9abe	m
+block.minecraft.orange_carpet	07498a970bd7fbe6	m	orange Teppich
+block.minecraft.orange_concrete	93757970bde603d1	m	orange Beton
+block.minecraft.orange_concrete_powder	3c49d33f1aa6ff13	m	orange Trockenbeton
+block.minecraft.orange_concrete_slab	ed228b71f6026ceb	f	orange Betonstufe
+block.minecraft.orange_concrete_stairs	b4086f0c403b2281	f	orange Betontreppe
+block.minecraft.orange_glazed_terracotta	c2fbcbae8f36c2aa	f	orange glasierte Keramik
+block.minecraft.orange_poplar_leaves	6e001a309638a529	n	orange Pappellaub
+block.minecraft.orange_shulker_box	732e1b0af3598c92	f	orange Shulker-Kiste
+block.minecraft.orange_stained_glass	3b8996a076143cde	n	orange Glas
+block.minecraft.orange_stained_glass_pane	42985291fd38dca5	f	orange Glasscheibe
+block.minecraft.orange_terracotta	2b4f398774f4d861	f	orange Keramik
+block.minecraft.orange_tulip	e7e12e5f5f840262	f	orange Tulpe
+block.minecraft.orange_wool	0ab644fab41ffc99	f	orange Wolle
+block.minecraft.orange_wool_slab	280af2b5601922a7	f	orange Wollstufe
+block.minecraft.orange_wool_stairs	41d68367a597f49a	f	orange Wolltreppe
+block.minecraft.oxeye_daisy	a13d2f3389f44b3b	f
+block.minecraft.oxidized_chiseled_copper	60369a2a2507ad23	m	oxidierte gemeißelte Kupferblock
+block.minecraft.oxidized_copper	5f7f7aa8f186b34e	m	oxidierte Kupferblock
+block.minecraft.oxidized_copper_bars	fd78f9b6d4f0b464	n	oxidierte Kupfergitter
+block.minecraft.oxidized_copper_bulb	b0d5f074671a941d	f	oxidierte Kupferleuchte
+block.minecraft.oxidized_copper_chain	64a5067c9a03664e	f	oxidierte Kupferkette
+block.minecraft.oxidized_copper_chest	00bee7baa75a1c6a	f	oxidierte Kupfertruhe
+block.minecraft.oxidized_copper_door	3802ff5f3c0d6e03	f	oxidierte Kupfertür
+block.minecraft.oxidized_copper_golem_statue	46dbc104b5a88021	f	oxidierte Kupfergolemstatue
+block.minecraft.oxidized_copper_grate	e7f8cc1bb80fb672	m	oxidierte Kupferrost
+block.minecraft.oxidized_copper_lantern	955c6893c9c9d044	f	oxidierte Kupferlaterne
+block.minecraft.oxidized_copper_trapdoor	84de49f5bf923858	f	oxidierte Kupferfalltür
+block.minecraft.oxidized_cut_copper	d18c23cd5f4dbc8f	m	oxidierte geschnittene Kupferblock
+block.minecraft.oxidized_cut_copper_slab	09003e52966b31f6	f	oxidierte geschnittene Kupferstufe
+block.minecraft.oxidized_cut_copper_stairs	304bf56fde39a0f5	f	oxidierte geschnittene Kupfertreppe
+block.minecraft.oxidized_lightning_rod	d1844c2bd9b42dff	m	oxidierte Blitzableiter
+block.minecraft.packed_ice	548956a1388ad41b	n
+block.minecraft.packed_ice_brick_slab	8835f0957277b4ea	f
+block.minecraft.packed_ice_brick_stairs	1f5e2721488da343	f
+block.minecraft.packed_ice_brick_wall	7eebdbce8a9f16a9	f
+block.minecraft.packed_ice_bricks	e4887dfbd23b48ed	pl
+block.minecraft.packed_mud	e9ddb3b7e5861ea2	m	feste Schlamm
+block.minecraft.pale_hanging_moss	513cf708619d7553	n	hängende Blassmoos
+block.minecraft.pale_moss_block	32516c02e39e1f50	m
+block.minecraft.pale_moss_carpet	f44093081e1e91d8	m
+block.minecraft.pale_oak_button	6014067d2d536017	m
+block.minecraft.pale_oak_door	8388e8fadbbdc264	f
+block.minecraft.pale_oak_fence	2e87873a54bb6841	m
+block.minecraft.pale_oak_fence_gate	41c018170450ab5e	n
+block.minecraft.pale_oak_hanging_sign	14011847ff1632d5	n
+block.minecraft.pale_oak_leaves	9de8ff05c8e31ba2	n
+block.minecraft.pale_oak_log	e51cd91db2723037	m
+block.minecraft.pale_oak_planks	d713c6ecef59f559	pl
+block.minecraft.pale_oak_pressure_plate	72fd12deb5d1e11a	f
+block.minecraft.pale_oak_sapling	63ed940a7acbf4de	m
+block.minecraft.pale_oak_shelf	6573f021f3a052e9	n
+block.minecraft.pale_oak_sign	44491523d7b81dfe	n
+block.minecraft.pale_oak_slab	5a777f23d69f41c5	f
+block.minecraft.pale_oak_stairs	7d9dc1eace7fe56b	f
+block.minecraft.pale_oak_trapdoor	f0f43a74c37ffdd8	f
+block.minecraft.pale_oak_wall_hanging_sign	073be41d2ee3aebe	n
+block.minecraft.pale_oak_wall_sign	b47e59a6a1bb7acd	n
+block.minecraft.pale_oak_wood	aaac56911ac9f2f7	n
+block.minecraft.pearlescent_froglight	9b2b1f1afe454736	n	perlmutterne Froschlicht
+block.minecraft.peony	7ceaf5124c6d7532	f
+block.minecraft.petrified_oak_slab	1d10c94ad2deb82e	f	versteinerte Eichenholzstufe
+block.minecraft.piglin_head	b490a2241705cbca	m
+block.minecraft.piglin_wall_head	17a160d15b6f2b8e	m
+block.minecraft.pink_banner	28ef01d4a7ccb2ca	n	rosa Banner
+block.minecraft.pink_bed	2ba3929a9fa55a21	n	rosa Bett
+block.minecraft.pink_candle	3eac8203c8ce85d8	f	rosa Kerze
+block.minecraft.pink_candle_cake	f43ee47483bfda86	m
+block.minecraft.pink_carpet	98527bb8b6773bbe	m	rosa Teppich
+block.minecraft.pink_concrete	146e15a15af24460	m	rosa Beton
+block.minecraft.pink_concrete_powder	daf994e0646daa2c	m	rosa Trockenbeton
+block.minecraft.pink_concrete_slab	e8fd787d6de71d83	f	rosa Betonstufe
+block.minecraft.pink_concrete_stairs	466d80f091954605	f	rosa Betontreppe
+block.minecraft.pink_glazed_terracotta	c394a4e3810bcf14	f	rosa glasierte Keramik
+block.minecraft.pink_petals	a863eed3e764e3d0	pl	rosa Blütenblätter
+block.minecraft.pink_shulker_box	4027544b7a97626b	f	rosa Shulker-Kiste
+block.minecraft.pink_stained_glass	133534190519c30c	n	rosa Glas
+block.minecraft.pink_stained_glass_pane	e17622badc23a949	f	rosa Glasscheibe
+block.minecraft.pink_terracotta	b3fd25799ea40e84	f	rosa Keramik
+block.minecraft.pink_tulip	940f050db13262f3	f	rosa Tulpe
+block.minecraft.pink_wool	e84a256b21e4de12	f	rosa Wolle
+block.minecraft.pink_wool_slab	f0ef596bb283b695	f	rosa Wollstufe
+block.minecraft.pink_wool_stairs	ec86550b3f81cd4c	f	rosa Wolltreppe
+block.minecraft.piston	41f9cfa677c687f3	m
+block.minecraft.piston_head	c0d1a2ab0bc658a4	m
+block.minecraft.pitcher_crop	887283182f402098	m
+block.minecraft.pitcher_plant	87610e7d27dc277c	f
+block.minecraft.player_head	51c23f8a7d67ae38	m
+block.minecraft.player_wall_head	0ee3a3c05a1cf62a	m
+block.minecraft.podzol	1c6f0e66c7297bf6	m
+block.minecraft.pointed_dripstone	7f01236d619b658e	m	spitze Tropfstein
+block.minecraft.polished_andesite	49cb20935523f155	m	polierte Andesit
+block.minecraft.polished_andesite_slab	492e43ae70e88fb6	f	polierte Andesitstufe
+block.minecraft.polished_andesite_stairs	b36291fe12e41bf9	f	polierte Andesittreppe
+block.minecraft.polished_basalt	57b7844010e1d5a4	m	polierte Basalt
+block.minecraft.polished_blackstone	6532c359704d968c	m	polierte Schwarzstein
+block.minecraft.polished_blackstone_brick_slab	956d5fcdb22b1c23	f	polierte Schwarzsteinziegelstufe
+block.minecraft.polished_blackstone_brick_stairs	68ff4f16d0ab6e5a	f	polierte Schwarzsteinziegeltreppe
+block.minecraft.polished_blackstone_brick_wall	3509cbfecc31b8fb	f	polierte Schwarzsteinziegelmauer
+block.minecraft.polished_blackstone_bricks	3da160bb124d2919	pl	polierten Schwarzsteinziegel
+block.minecraft.polished_blackstone_button	42574418a92014d7	m	polierte Schwarzsteinknopf
+block.minecraft.polished_blackstone_pressure_plate	46bd967b2f2e07fa	f	polierte Schwarzsteindruckplatte
+block.minecraft.polished_blackstone_slab	abdb3c7ff8fe01ae	f	polierte Schwarzsteinstufe
+block.minecraft.polished_blackstone_stairs	49a028df7811d234	f	polierte Schwarzsteintreppe
+block.minecraft.polished_blackstone_wall	473fba00bc5cda62	f	polierte Schwarzsteinmauer
+block.minecraft.polished_calcite	28fd006abe22bf6f	m	polierte Kalzit
+block.minecraft.polished_calcite_brick_slab	e9381cbc05c0e43f	f	polierte Kalzitziegelstufe
+block.minecraft.polished_calcite_brick_stairs	991059f0ec660e72	f	polierte Kalzitziegeltreppe
+block.minecraft.polished_calcite_brick_wall	16775ac16f196742	f	polierte Kalzitziegelmauer
+block.minecraft.polished_calcite_bricks	99b604b5ddd0ba43	pl	polierten Kalzitziegel
+block.minecraft.polished_calcite_slab	7f0f6eec0c7fe3a9	f	polierte Kalzitstufe
+block.minecraft.polished_calcite_stairs	ff93fc365028dad9	f	polierte Kalzittreppe
+block.minecraft.polished_calcite_wall	99bfe114a6bb150b	f	polierte Kalzitmauer
+block.minecraft.polished_cinnabar	fc12edb06814c588	m	polierte Zinnober
+block.minecraft.polished_cinnabar_slab	cbbd8b4b92e4f9ab	f	polierte Zinnoberstufe
+block.minecraft.polished_cinnabar_stairs	05480998a2ccf18b	f	polierte Zinnobertreppe
+block.minecraft.polished_cinnabar_wall	da7d04060580687d	f	polierte Zinnobermauer
+block.minecraft.polished_deepslate	df1464ed9001c853	m	polierte Tiefenschiefer
+block.minecraft.polished_deepslate_slab	8b28b407e5266e13	f	polierte Tiefenschieferstufe
+block.minecraft.polished_deepslate_stairs	527030b661a57804	f	polierte Tiefenschiefertreppe
+block.minecraft.polished_deepslate_wall	e1b64b964dfd9424	f	polierte Tiefenschiefermauer
+block.minecraft.polished_diorite	cd687fac95db32c9	m	polierte Diorit
+block.minecraft.polished_diorite_slab	26c051b5fab59d10	f	polierte Dioritstufe
+block.minecraft.polished_diorite_stairs	0b6c59558aa4f029	f	polierte Diorittreppe
+block.minecraft.polished_granite	32ec804529a19e9e	m	polierte Granit
+block.minecraft.polished_granite_slab	5bc85dc6a162d62e	f	polierte Granitstufe
+block.minecraft.polished_granite_stairs	3b28bca877700c1f	f	polierte Granittreppe
+block.minecraft.polished_sulfur	2387a070bbcd0e53	m	polierte Schwefel
+block.minecraft.polished_sulfur_slab	023f4abe8ec862f9	f	polierte Schwefelstufe
+block.minecraft.polished_sulfur_stairs	fcc9595d5f9142ce	f	polierte Schwefeltreppe
+block.minecraft.polished_sulfur_wall	e234730b35b6db34	f	polierte Schwefelmauer
+block.minecraft.polished_tuff	1af37ec0da05f5ef	m	polierte Tuffstein
+block.minecraft.polished_tuff_slab	ae7e8dc6bdddb792	f	polierte Tuffsteinstufe
+block.minecraft.polished_tuff_stairs	2866fa13bf2d1da6	f	polierte Tuffsteintreppe
+block.minecraft.polished_tuff_wall	31bf07430dd5779d	f	polierte Tuffsteinmauer
+block.minecraft.poplar_button	3e369ba931cbd641	m
+block.minecraft.poplar_door	d273215b5f5ae5d0	f
+block.minecraft.poplar_fence	5f554440c389087c	m
+block.minecraft.poplar_fence_gate	3e6e8ce0e7838fea	n
+block.minecraft.poplar_hanging_sign	b46afed12f783c00	n
+block.minecraft.poplar_leaves	4886fd5542cd28ff	n
+block.minecraft.poplar_log	5ad3ea96f4f53b50	m
+block.minecraft.poplar_planks	4b3d4ce024675723	pl
+block.minecraft.poplar_pressure_plate	31cf252489e37ddc	f
+block.minecraft.poplar_sapling	bd5ee75aa62fed17	m
+block.minecraft.poplar_shelf	9abcd7f0e512d3e8	n
+block.minecraft.poplar_sign	4f3fd946c9f7a9ec	n
+block.minecraft.poplar_slab	4c5d48b7444d1863	f
+block.minecraft.poplar_stairs	c5bc4549cc46c4d6	f
+block.minecraft.poplar_trapdoor	c258381a54d547f0	f
+block.minecraft.poplar_wall_hanging_sign	c15f7bc6a20c7edc	n
+block.minecraft.poplar_wall_sign	e1975364b617d436	n
+block.minecraft.poplar_wood	6a8e279960a4ce97	n
+block.minecraft.poppy	edd09c9f5c7d63c6	m
+block.minecraft.potatoes	4cd26d4d37f71602	pl
+block.minecraft.potent_sulfur	8466da4a78c28585	m	reaktive Schwefel
+block.minecraft.potted_acacia_sapling	7722090f49a4579c	m	eingetopfte Akaziensetzling
+block.minecraft.potted_allium	0fae92576a6f2e66	m	eingetopfte Zierlauch
+block.minecraft.potted_azalea_bush	1768a747f099ae4b	f	eingetopfte Azalee
+block.minecraft.potted_azure_bluet	9046e6bd47fa4bc5	n	eingetopfte Porzellansternchen
+block.minecraft.potted_bamboo	e9587aefaea1530b	m	eingetopfte Bambus
+block.minecraft.potted_birch_sapling	62eda7194cc39d25	m	eingetopfte Birkensetzling
+block.minecraft.potted_blue_orchid	453bf15fbf8c16f5	f	eingetopfte blaue Orchidee
+block.minecraft.potted_brown_mushroom	36c60017e63ee880	m	eingetopfte braune Pilz
+block.minecraft.potted_cactus	0e108eb67967e152	m	eingetopfte Kaktus
+block.minecraft.potted_cherry_sapling	a8ef4b9c3bb12e19	m	eingetopfte Kirschsetzling
+block.minecraft.potted_closed_eyeblossom	b17c4c2f665ff80f	f	eingetopfte geschlossene Augenblüte
+block.minecraft.potted_cornflower	52b7c54008a6f86b	f	eingetopfte Kornblume
+block.minecraft.potted_crimson_fungus	c063c99287ac571b	m	eingetopfte Karmesinpilz
+block.minecraft.potted_crimson_roots	8b01eb11fd7ce86c	pl	eingetopften Karmesinwurzeln
+block.minecraft.potted_dandelion	bcd3349ff76fdb0f	m	eingetopfte Löwenzahn
+block.minecraft.potted_dark_oak_sapling	9912ed16c4478822	m	eingetopfte Schwarzeichensetzling
+block.minecraft.potted_dead_bush	d3704cd8ae21f87b	m	eingetopfte tote Busch
+block.minecraft.potted_fern	7c4ea9ee6f9cd352	m	eingetopfte Farn
+block.minecraft.potted_flowering_azalea_bush	151f577afa47db83	f	eingetopfte blühende Azalee
+block.minecraft.potted_golden_dandelion	bc414f97727e0484	m	eingetopfte goldene Löwenzahn
+block.minecraft.potted_jungle_sapling	77197bc31653a499	m	eingetopfte Tropenbaumsetzling
+block.minecraft.potted_lily_of_the_valley	8a5d272dfd6966c6	n	eingetopfte Maiglöckchen
+block.minecraft.potted_mangrove_propagule	6d3298b112e6127d	m	eingetopfte Mangroven-Keimling
+block.minecraft.potted_oak_sapling	6ad2f90ddc8bdb4e	m	eingetopfte Eichensetzling
+block.minecraft.potted_open_eyeblossom	6b3186eee284bee0	f	eingetopfte geöffnete Augenblüte
+block.minecraft.potted_orange_tulip	d962f475f005f8c9	f	eingetopfte orange Tulpe
+block.minecraft.potted_oxeye_daisy	05163cc4339f49ba	f	eingetopfte Margerite
+block.minecraft.potted_pale_oak_sapling	93b55061b1bbb60b	m	eingetopfte Blasseichensetzling
+block.minecraft.potted_pink_tulip	fc13535ee4bb326f	f	eingetopfte rosa Tulpe
+block.minecraft.potted_poplar_sapling	ab20f150be88334c	m	eingetopfte Pappelsetzling
+block.minecraft.potted_poppy	dfcc8a32185478a3	m	eingetopfte Mohn
+block.minecraft.potted_red_mushroom	1a2b1d7aea61e4cc	m	eingetopfte rote Pilz
+block.minecraft.potted_red_tulip	0817d5e32fad12e4	f	eingetopfte rote Tulpe
+block.minecraft.potted_spruce_sapling	16d07dcd232a03b8	m	eingetopfte Fichtensetzling
+block.minecraft.potted_torchflower	569ba05373c6923a	f	eingetopfte Fackellilie
+block.minecraft.potted_warped_fungus	d8b75f2084bfca1f	m	eingetopfte Wirrpilz
+block.minecraft.potted_warped_roots	88d51a9ed20fca9d	pl	eingetopften Wirrwurzeln
+block.minecraft.potted_white_tulip	ab018e2bc53c0e57	f	eingetopfte weiße Tulpe
+block.minecraft.potted_wither_rose	0908460ddc36904b	f	eingetopfte Wither-Rose
+block.minecraft.powder_snow	e9484623975383bf	m
+block.minecraft.powder_snow_cauldron	d9119da2cb9ec8b3	m
+block.minecraft.powered_rail	304132487342f132	f
+block.minecraft.prismarine	617160c931fd5b95	m
+block.minecraft.prismarine_brick_slab	d01a830996408e65	f
+block.minecraft.prismarine_brick_stairs	f814da1645438f54	f
+block.minecraft.prismarine_bricks	f048fa6605d9898c	pl
+block.minecraft.prismarine_slab	43818f671c04fd08	f
+block.minecraft.prismarine_stairs	7bef7c338bc7512a	f
+block.minecraft.prismarine_wall	38b50f63b20a930b	f
+block.minecraft.pumpkin	3c84dcd03e0c0e4b	m
+block.minecraft.pumpkin_stem	c40fc93eec9eda66	f
+block.minecraft.purple_banner	4903b277f35336ab	n	violette Banner
+block.minecraft.purple_bed	f253bd40474bd1c8	n	violette Bett
+block.minecraft.purple_candle	586d47d27ce1c3a8	f	violette Kerze
+block.minecraft.purple_candle_cake	de6f9e5e15d78e54	m
+block.minecraft.purple_carpet	cdbe2724835ef225	m	violette Teppich
+block.minecraft.purple_concrete	566d1abec9467fd2	m	violette Beton
+block.minecraft.purple_concrete_powder	dc2fabf413f28f50	m	violette Trockenbeton
+block.minecraft.purple_concrete_slab	c18696a778eaa50a	f	violette Betonstufe
+block.minecraft.purple_concrete_stairs	dc11962f500446a2	f	violette Betontreppe
+block.minecraft.purple_glazed_terracotta	d45a71fc60b67f09	f	violette glasierte Keramik
+block.minecraft.purple_shulker_box	b4312046b6535f62	f	violette Shulker-Kiste
+block.minecraft.purple_stained_glass	a9a97eab1a43e347	n	violette Glas
+block.minecraft.purple_stained_glass_pane	449325e0f417c772	f	violette Glasscheibe
+block.minecraft.purple_terracotta	a9e56966103ab9f3	f	violette Keramik
+block.minecraft.purple_wool	ae2b0afa0c3b5edf	f	violette Wolle
+block.minecraft.purple_wool_slab	2004d690e7c784d7	f	violette Wollstufe
+block.minecraft.purple_wool_stairs	1665ef0fc88bb4eb	f	violette Wolltreppe
+block.minecraft.purpur_block	2b8c694aff50e49f	m
+block.minecraft.purpur_pillar	e2347520e9630a78	f
+block.minecraft.purpur_slab	d047dcdf99a35ae3	f
+block.minecraft.purpur_stairs	f68e905e17cfe886	f
+block.minecraft.quartz_block	19798484aa847196	m
+block.minecraft.quartz_bricks	cbb7174a414efd4d	pl
+block.minecraft.quartz_pillar	fa0d678d9e985728	f
+block.minecraft.quartz_slab	f90e0aa61d11bf1a	f
+block.minecraft.quartz_stairs	dee98dd5ef9a6162	f
+block.minecraft.rail	4b2e4debd62046ba	f
+block.minecraft.raw_copper_block	578f68850dff2cb6	m
+block.minecraft.raw_gold_block	878a85f295f839c0	m
+block.minecraft.raw_iron_block	e515a677b9d0f2e2	m
+block.minecraft.red_banner	dd135d1c33dd52e6	n	rote Banner
+block.minecraft.red_bed	31608214e2828e1d	n	rote Bett
+block.minecraft.red_candle	b1a81c5881866984	f	rote Kerze
+block.minecraft.red_candle_cake	157ee24337e998b4	m
+block.minecraft.red_carpet	d487abafd412cd88	m	rote Teppich
+block.minecraft.red_concrete	36b5789817a9c0dd	m	rote Beton
+block.minecraft.red_concrete_powder	0a08b32aa06df8c8	m	rote Trockenbeton
+block.minecraft.red_concrete_slab	29dc525a355b23f1	f	rote Betonstufe
+block.minecraft.red_concrete_stairs	4e751fc2ecd490ad	f	rote Betontreppe
+block.minecraft.red_glazed_terracotta	018c316143a13502	f	rote glasierte Keramik
+block.minecraft.red_mushroom	5222d929ce533c28	m	rote Pilz
+block.minecraft.red_mushroom_block	422f32a6eb8946f1	m	rote Pilzblock
+block.minecraft.red_nether_brick_slab	bc9e60229e36238d	f	rote Netherziegelstufe
+block.minecraft.red_nether_brick_stairs	a25f76e6caabc809	f	rote Netherziegeltreppe
+block.minecraft.red_nether_brick_wall	77da578c07d06ab2	f	rote Netherziegelmauer
+block.minecraft.red_nether_bricks	0022e92737cfe3fe	pl	roten Netherziegel
+block.minecraft.red_poplar_leaves	539b545b1da570cc	n	rote Pappellaub
+block.minecraft.red_sand	8164107f8276c123	m	rote Sand
+block.minecraft.red_sandstone	b44b1af44e6cfa07	m	rote Sandstein
+block.minecraft.red_sandstone_slab	9b69769ced37227e	f	rote Sandsteinstufe
+block.minecraft.red_sandstone_stairs	a17d281e55ac8511	f	rote Sandsteintreppe
+block.minecraft.red_sandstone_wall	ee444cecd982b220	f	rote Sandsteinmauer
+block.minecraft.red_shrub	f2f092d46ba984ac	m	rote Strauch
+block.minecraft.red_shulker_box	3d641409d232e1f9	f	rote Shulker-Kiste
+block.minecraft.red_stained_glass	136dd07b1ac94850	n	rote Glas
+block.minecraft.red_stained_glass_pane	5f2601f904e1b9dc	f	rote Glasscheibe
+block.minecraft.red_terracotta	b4ff97f53ccf5155	f	rote Keramik
+block.minecraft.red_tulip	9259946beb810c98	f	rote Tulpe
+block.minecraft.red_wool	1828f56a5ecc248f	f	rote Wolle
+block.minecraft.red_wool_slab	fcce5a291e60beea	f	rote Wollstufe
+block.minecraft.red_wool_stairs	67ef57555fb7a7ad	f	rote Wolltreppe
+block.minecraft.redstone_block	4cb26b1730594ab3	m
+block.minecraft.redstone_lamp	7a01946dd583e82f	f
+block.minecraft.redstone_ore	9e418de6cd041e9a	n
+block.minecraft.redstone_torch	ce126bcbfc9ede1f	f
+block.minecraft.redstone_wall_torch	e73a23c6749b622e	f
+block.minecraft.redstone_wire	dd0964d2f6e55a36	f
+block.minecraft.reinforced_deepslate	f6c1398f39f194c3	m	verstärkte Tiefenschiefer
+block.minecraft.repeater	5521caabd71a01fc	m
+block.minecraft.repeating_command_block	41c560bf4b9c4c3e	m
+block.minecraft.resin_block	107e494e4f0753bd	m
+block.minecraft.resin_brick_slab	231e331bd5663691	f
+block.minecraft.resin_brick_stairs	0cd07d2375071998	f
+block.minecraft.resin_brick_wall	ed69930643121597	f
+block.minecraft.resin_bricks	26591a47346c5736	pl
+block.minecraft.resin_clump	37c01796e4633824	m
+block.minecraft.respawn_anchor	4242d1fd614a32da	m
+block.minecraft.rooted_dirt	39a7c3e73858727e	f
+block.minecraft.rose_bush	2fe4a8e93c3eb1ee	m
+block.minecraft.sand	82855c11ae69b065	m
+block.minecraft.sandstone	3361861bfc208b52	m
+block.minecraft.sandstone_slab	a1c94441a84f297d	f
+block.minecraft.sandstone_stairs	056ccde59677260e	f
+block.minecraft.sandstone_wall	3c67881daf428ec3	f
+block.minecraft.scaffolding	90b23c1a3940b694	n
+block.minecraft.sculk_catalyst	ca76d39d0f0079fb	m
+block.minecraft.sculk_sensor	79ea520f67abc44c	m
+block.minecraft.sculk_shrieker	159237c3184a5b19	m
+block.minecraft.sculk_vein	948405c4d531b73c	f
+block.minecraft.sea_lantern	486d68ebdef58d40	f
+block.minecraft.sea_pickle	b8fcf210d5e18eb0	f
+block.minecraft.seagrass	9618bb84527fca5d	n
+block.minecraft.shelf_mushroom	e881f3e6a76d49ca	m
+block.minecraft.short_dry_grass	290bdd9c634e45ec	n	niedrige Trockengras
+block.minecraft.short_grass	395b3a9c95ba0480	n	niedrige Gras
+block.minecraft.shroomlight	c9873f4bdb990922	n
+block.minecraft.shulker_box	d00df0c9eaf14426	f
+block.minecraft.skeleton_skull	edfc9e7c0d577d58	m
+block.minecraft.skeleton_wall_skull	fd738a02c5810e69	m
+block.minecraft.slime_block	8524d6754998e5dd	m
+block.minecraft.small_amethyst_bud	02afdf215f24e908	f	kleine Amethystknospe
+block.minecraft.small_dripleaf	415498b6bd18b892	n	kleine Tropfblatt
+block.minecraft.smithing_table	154d41526862a56e	m
+block.minecraft.smoker	ed43079ea145b451	m
+block.minecraft.smooth_basalt	1639ccc93181238c	m	glatte Basalt
+block.minecraft.smooth_quartz	da9eaaffcdd98920	m	glatte Quarzblock
+block.minecraft.smooth_quartz_slab	09f9aa86e2d36ad9	f	glatte Quarzstufe
+block.minecraft.smooth_quartz_stairs	711b7228f49ebe0d	f	glatte Quarztreppe
+block.minecraft.smooth_red_sandstone	df229dd38fdeaeb6	m	glatte rote Sandstein
+block.minecraft.smooth_red_sandstone_slab	9e75c7e8198bbcb4	f	glatte rote Sandsteinstufe
+block.minecraft.smooth_red_sandstone_stairs	8ac9c05a67709387	f	glatte rote Sandsteintreppe
+block.minecraft.smooth_sandstone	dd65db9d72638640	m	glatte Sandstein
+block.minecraft.smooth_sandstone_slab	223984e7f2a36877	f	glatte Sandsteinstufe
+block.minecraft.smooth_sandstone_stairs	1cea7981b2fe5e97	f	glatte Sandsteintreppe
+block.minecraft.smooth_stone	95c208bde12dcd73	m	glatte Stein
+block.minecraft.smooth_stone_slab	1a2f3b447d7dd12e	f	glatte Steinstufe
+block.minecraft.sniffer_egg	a013ddbe6fa65582	n
+block.minecraft.snow	882ec0ce952f3700	m
+block.minecraft.snow_block	f33eea110dfba45b	m
+block.minecraft.snow_brick_slab	4de80f65d3b63904	f
+block.minecraft.snow_brick_stairs	67b760422c3a6b89	f
+block.minecraft.snow_brick_wall	70dce559719635b4	f
+block.minecraft.snow_bricks	fd0ddab4f7089d34	pl
+block.minecraft.soul_campfire	e76d101d0fceea37	n
+block.minecraft.soul_fire	4feb644ba739cd67	n
+block.minecraft.soul_lantern	e55cf33ed932ad53	f
+block.minecraft.soul_sand	895b1c0ba6deecbf	m
+block.minecraft.soul_soil	4a7e85832b57a9d4	f
+block.minecraft.soul_torch	771f32e6a1f4e0be	f
+block.minecraft.soul_wall_torch	83fa15ddb306d903	f
+block.minecraft.spawner	89bb4efe4151b8b5	m
+block.minecraft.sponge	c9fb72104e926c23	m
+block.minecraft.spore_blossom	90cf76a6db59e51d	f
+block.minecraft.spruce_button	5340163b887c9982	m
+block.minecraft.spruce_door	608bf86d2d2f0371	f
+block.minecraft.spruce_fence	8b6d4aa4ecc2ded9	m
+block.minecraft.spruce_fence_gate	dcf144638b64be29	n
+block.minecraft.spruce_hanging_sign	a708e5b11c955f39	n
+block.minecraft.spruce_leaves	02941f0723d8a961	pl
+block.minecraft.spruce_log	92927409bd563631	m
+block.minecraft.spruce_planks	5f0adb44338f3daf	pl
+block.minecraft.spruce_pressure_plate	cd86b6f02d48c2df	f
+block.minecraft.spruce_sapling	c11a5b7a1adffcde	m
+block.minecraft.spruce_shelf	baee74aa2a684bf7	n
+block.minecraft.spruce_sign	bfbac8dc57d7d00b	n
+block.minecraft.spruce_slab	74483d2f2ac04b61	f
+block.minecraft.spruce_stairs	f23f699961b3f4cf	f
+block.minecraft.spruce_trapdoor	4fd2f40d40a1bf9c	f
+block.minecraft.spruce_wall_hanging_sign	61a87ef8e7d41b9b	n
+block.minecraft.spruce_wall_sign	599291d7bf27a313	n
+block.minecraft.spruce_wood	cc8ad206404248d6	n
+block.minecraft.sticky_piston	05c99e2b5137d0d0	m	klebrige Kolben
+block.minecraft.stone	795b5603753a3fd5	m
+block.minecraft.stone_brick_slab	b610500fb59c7898	f
+block.minecraft.stone_brick_stairs	8ae351fc2da56dbc	f
+block.minecraft.stone_brick_wall	d75a845eb568f910	f
+block.minecraft.stone_bricks	7da5b5e1f52ab791	pl
+block.minecraft.stone_button	52240f1dba27f054	m
+block.minecraft.stone_pressure_plate	ad98ea2775bb86ea	f
+block.minecraft.stone_slab	992d3c0bd4ee4e29	f
+block.minecraft.stone_stairs	73a9dea220ef9900	f
+block.minecraft.stonecutter	40c1aa4538378553	f
+block.minecraft.straw_bed	70de67780f984d78	n
+block.minecraft.stripped_acacia_log	ed949319b0f8d572	m	entrindete Akazienstamm
+block.minecraft.stripped_acacia_wood	5a8fc4f677342792	n	entrindete Akazienholz
+block.minecraft.stripped_bamboo_block	91068a9c7236336b	m	geschälte Bambusblock
+block.minecraft.stripped_birch_log	3fff80adc0c7149f	m	entrindete Birkenstamm
+block.minecraft.stripped_birch_wood	fda9491394608065	n	entrindete Birkenholz
+block.minecraft.stripped_cherry_log	4e96067507b5d6a1	m	entrindete Kirschstamm
+block.minecraft.stripped_cherry_wood	9006d083269e9d0a	n	entrindete Kirschholz
+block.minecraft.stripped_crimson_hyphae	846d8ec6e5b8547f	pl	geschälten Karmesinhyphen
+block.minecraft.stripped_crimson_stem	10143be9ef57b677	m	geschälte Karmesinstiel
+block.minecraft.stripped_dark_oak_log	3ef1245932316a62	m	entrindete Schwarzeichenstamm
+block.minecraft.stripped_dark_oak_wood	dfc23b98b25bdf4c	n	entrindete Schwarzeichenholz
+block.minecraft.stripped_jungle_log	677e03c5618023af	m	entrindete Tropenbaumstamm
+block.minecraft.stripped_jungle_wood	8ca9c4e1e2c801f7	n	entrindete Tropenholz
+block.minecraft.stripped_mangrove_log	8722bedb2c8205cc	m	entrindete Mangrovenstamm
+block.minecraft.stripped_mangrove_wood	5f1ce459091fdc32	n	entrindete Mangrovenholz
+block.minecraft.stripped_oak_log	e5cd148847535090	m	entrindete Eichenstamm
+block.minecraft.stripped_oak_wood	ce212f28d53e1488	n	entrindete Eichenholz
+block.minecraft.stripped_pale_oak_log	20b24fa472857eab	m	entrindete Blasseichenstamm
+block.minecraft.stripped_pale_oak_wood	7a0144d416eb0f4c	n	entrindete Blasseichenholz
+block.minecraft.stripped_poplar_log	c5d7a501dee0caf6	m	entrindete Pappelstamm
+block.minecraft.stripped_poplar_wood	8bc467c0e7792a10	n	entrindete Pappelholz
+block.minecraft.stripped_spruce_log	155df008fd821870	m	entrindete Fichtenstamm
+block.minecraft.stripped_spruce_wood	3d44e64093d9c3a7	n	entrindete Fichtenholz
+block.minecraft.stripped_warped_hyphae	b4e6973570be89fb	pl	geschälten Wirrhyphen
+block.minecraft.stripped_warped_stem	2834408bbeb4b628	m	geschälte Wirrstiel
+block.minecraft.structure_block	6abc44ef4960ce96	m
+block.minecraft.structure_void	adb2e533a3b32bd0	f
+block.minecraft.sugar_cane	6dbc325c4dcfc6d9	n
+block.minecraft.sulfur	618ab552f23a1849	m
+block.minecraft.sulfur_brick_slab	793a4dec94c0b166	f
+block.minecraft.sulfur_brick_stairs	51eeccd2ab3df405	f
+block.minecraft.sulfur_brick_wall	59f6a4c2c40a7627	f
+block.minecraft.sulfur_bricks	cea6bf64ccf6b6cb	pl
+block.minecraft.sulfur_slab	6be7895dca6018aa	f
+block.minecraft.sulfur_spike	eb5102c62af52ec8	f
+block.minecraft.sulfur_stairs	f3f3c2f98bd250b2	f
+block.minecraft.sulfur_wall	ad465cbc96cc4b68	f
+block.minecraft.sunflower	7e9029c1d9bc10de	f
+block.minecraft.suspicious_gravel	ba4bdf2a26764db7	m	seltsame Kies
+block.minecraft.suspicious_sand	4d84b508f37090f2	m	seltsame Sand
+block.minecraft.sweet_berry_bush	29056120ab06b6ea	m
+block.minecraft.tall_dry_grass	12c61f1ace5927bb	n	hohe Trockengras
+block.minecraft.tall_grass	aa5ba931e60eb8ec	n	hohe Gras
+block.minecraft.tall_seagrass	66deffb3fe0718de	n	hohe Seegras
+block.minecraft.target	28196a3f4c019a53	m
+block.minecraft.terracotta	68cf7d6661b1f315	f
+block.minecraft.test_block	63a0d54113b8c0c0	m
+block.minecraft.test_instance_block	80324747719a934d	m
+block.minecraft.tinted_glass	907f4e1056a8022e	n	getönte Glas
+block.minecraft.tnt	0e323f87076067ff	n
+block.minecraft.torch	dbfc0506465c0ddc	f
+block.minecraft.torchflower	75b81c1d4bed952e	f
+block.minecraft.torchflower_crop	b493770b3f566841	f
+block.minecraft.trapped_chest	e290cffe54fb9821	f
+block.minecraft.trial_spawner	b15cec342edeba4b	m
+block.minecraft.tripwire	e053a977da65aaeb	m
+block.minecraft.tripwire_hook	015663920b340d19	m
+block.minecraft.tube_coral	fcfaa452d13d4c48	f
+block.minecraft.tube_coral_block	d5afddda437858f7	m
+block.minecraft.tube_coral_fan	7466b53d550f56cf	m
+block.minecraft.tube_coral_wall_fan	7a5f71dd08d1c3ab	m
+block.minecraft.tuff	8cce002ebe1491b7	m
+block.minecraft.tuff_brick_slab	6abf181abc2b1fb3	f
+block.minecraft.tuff_brick_stairs	174be44084966a88	f
+block.minecraft.tuff_brick_wall	ec16edf8753757ab	f
+block.minecraft.tuff_bricks	0b44fdea663587b6	pl
+block.minecraft.tuff_slab	d45123081cbc33ef	f
+block.minecraft.tuff_stairs	f28e52f6d29f9e32	f
+block.minecraft.tuff_wall	3fe8c16bfdd0b4d3	f
+block.minecraft.turtle_egg	b2cbe6c736e32b6a	n
+block.minecraft.twisting_vines	ff3bb2deff0c10ba	pl
+block.minecraft.twisting_vines_plant	f06c0ab062d7857e	f
+block.minecraft.vault	66b29619571f9d35	m
+block.minecraft.verdant_froglight	d0d8d39cfbfc3d01	n	junggrüne Froschlicht
+block.minecraft.vine	7bccabfecb51fa4e	pl
+block.minecraft.void_air	10110a5ec799194e	f
+block.minecraft.wall_torch	76727e6f0389e802	f
+block.minecraft.warped_button	ef22be46e53dd13c	m
+block.minecraft.warped_door	809146cf119a823b	f
+block.minecraft.warped_fence	e03877635587afbc	m
+block.minecraft.warped_fence_gate	be5efe2324727d17	n
+block.minecraft.warped_fungus	42d1c6f1bade07b5	m
+block.minecraft.warped_hanging_sign	b195c1166b22113a	n
+block.minecraft.warped_hyphae	39ba1d67a0dcb55a	pl
+block.minecraft.warped_planks	d60bddabdccceb87	pl
+block.minecraft.warped_pressure_plate	2671dc1b2eaafd6e	f
+block.minecraft.warped_roots	a90b26ffa13f9f4b	pl
+block.minecraft.warped_shelf	65f413a9f720e56c	n
+block.minecraft.warped_sign	e98c16f48e55cd60	n
+block.minecraft.warped_slab	b454b55ae2c026ab	f
+block.minecraft.warped_stairs	d8279a34c3fcb30e	f
+block.minecraft.warped_stem	25b4137ccc408edf	m
+block.minecraft.warped_trapdoor	c6d1ac6987fc5594	f
+block.minecraft.warped_wall_hanging_sign	d3e53cffb889d34b	n
+block.minecraft.warped_wall_sign	a52b8fc6a56b37a1	n
+block.minecraft.warped_wart_block	f4dc585f9d404a4a	m
+block.minecraft.water	f942c0f4855b9008	n
+block.minecraft.water_cauldron	054a4b6d19a919f8	m
+block.minecraft.waxed_chiseled_copper	857c8a88d9710ed7	m	gewachste gemeißelte Kupferblock
+block.minecraft.waxed_copper_bars	b6ffda73f72e4cb8	n	gewachste Kupfergitter
+block.minecraft.waxed_copper_block	61db8f27b30e05ed	m	gewachste Kupferblock
+block.minecraft.waxed_copper_bulb	f1bc0b15a318fa9c	f	gewachste Kupferleuchte
+block.minecraft.waxed_copper_chain	9ba132d2afd23008	f	gewachste Kupferkette
+block.minecraft.waxed_copper_chest	47027aa15a93ca89	f	gewachste Kupfertruhe
+block.minecraft.waxed_copper_door	e21365183127dcc5	f	gewachste Kupfertür
+block.minecraft.waxed_copper_golem_statue	c32b7527ad15bebf	f	gewachste Kupfergolemstatue
+block.minecraft.waxed_copper_grate	e47a8d70956b0c70	m	gewachste Kupferrost
+block.minecraft.waxed_copper_lantern	ad332d1118933d11	f	gewachste Kupferlaterne
+block.minecraft.waxed_copper_trapdoor	2c05ca1a44c0409f	f	gewachste Kupferfalltür
+block.minecraft.waxed_cut_copper	83544faebca6f384	m	gewachste geschnittene Kupferblock
+block.minecraft.waxed_cut_copper_slab	6031fd99d4387c97	f	gewachste geschnittene Kupferstufe
+block.minecraft.waxed_cut_copper_stairs	530b85a47a296c63	f	gewachste geschnittene Kupfertreppe
+block.minecraft.waxed_exposed_chiseled_copper	901f9c48f740bc37	m	gewachste angelaufene gemeißelte Kupferblock
+block.minecraft.waxed_exposed_copper	dd498d6416ba6339	m	gewachste angelaufene Kupferblock
+block.minecraft.waxed_exposed_copper_bars	cc5536cb3b18c1cf	n	gewachste angelaufene Kupfergitter
+block.minecraft.waxed_exposed_copper_bulb	1621ee131895e7b5	f	gewachste angelaufene Kupferleuchte
+block.minecraft.waxed_exposed_copper_chain	cf0d4bcc17a4fd86	f	gewachste angelaufene Kupferkette
+block.minecraft.waxed_exposed_copper_chest	0a5abebe5c1c69e3	f	gewachste angelaufene Kupfertruhe
+block.minecraft.waxed_exposed_copper_door	29b2a056dd4ef677	f	gewachste angelaufene Kupfertür
+block.minecraft.waxed_exposed_copper_golem_statue	9f4611b668962b2a	f	gewachste angelaufene Kupfergolemstatue
+block.minecraft.waxed_exposed_copper_grate	462316e26fa6e4e1	m	gewachste angelaufene Kupferrost
+block.minecraft.waxed_exposed_copper_lantern	9c3addf82b7f02c4	f	gewachste angelaufene Kupferlaterne
+block.minecraft.waxed_exposed_copper_trapdoor	1156c38c08906a8c	f	gewachste angelaufene Kupferfalltür
+block.minecraft.waxed_exposed_cut_copper	c2c307ef940b7926	m	gewachste angelaufene geschnittene Kupferblock
+block.minecraft.waxed_exposed_cut_copper_slab	76c3857c524fcb45	f	gewachste angelaufene geschnittene Kupferstufe
+block.minecraft.waxed_exposed_cut_copper_stairs	777686c498b06857	f	gewachste angelaufene geschnittene Kupfertreppe
+block.minecraft.waxed_exposed_lightning_rod	b495d80bda0bc5d6	m	gewachste angelaufene Blitzableiter
+block.minecraft.waxed_lightning_rod	6d98a43068a49832	m	gewachste Blitzableiter
+block.minecraft.waxed_oxidized_chiseled_copper	0a2685111f8d42df	m	gewachste oxidierte gemeißelte Kupferblock
+block.minecraft.waxed_oxidized_copper	8aa1be32c728c279	m	gewachste oxidierte Kupferblock
+block.minecraft.waxed_oxidized_copper_bars	6b60c064346329d7	n	gewachste oxidierte Kupfergitter
+block.minecraft.waxed_oxidized_copper_bulb	ef4784e322f762df	f	gewachste oxidierte Kupferleuchte
+block.minecraft.waxed_oxidized_copper_chain	8c024a7e0be09f27	f	gewachste oxidierte Kupferkette
+block.minecraft.waxed_oxidized_copper_chest	494a3f06a135cbf1	f	gewachste oxidierte Kupfertruhe
+block.minecraft.waxed_oxidized_copper_door	63b3d64660fa2d48	f	gewachste oxidierte Kupfertür
+block.minecraft.waxed_oxidized_copper_golem_statue	971a9f35473b870e	f	gewachste oxidierte Kupfergolemstatue
+block.minecraft.waxed_oxidized_copper_grate	9754b0713e06a80a	m	gewachste oxidierte Kupferrost
+block.minecraft.waxed_oxidized_copper_lantern	db5a246bcd650f1e	f	gewachste oxidierte Kupferlaterne
+block.minecraft.waxed_oxidized_copper_trapdoor	c65766cbd11d13e7	f	gewachste oxidierte Kupferfalltür
+block.minecraft.waxed_oxidized_cut_copper	446768f9b787e85b	m	gewachste oxidierte geschnittene Kupferblock
+block.minecraft.waxed_oxidized_cut_copper_slab	65612d9c8f828b81	f	gewachste oxidierte geschnittene Kupferstufe
+block.minecraft.waxed_oxidized_cut_copper_stairs	d6eef176da727a3a	f	gewachste oxidierte geschnittene Kupfertreppe
+block.minecraft.waxed_oxidized_lightning_rod	1f7a1279a3d94439	m	gewachste oxidierte Blitzableiter
+block.minecraft.waxed_weathered_chiseled_copper	a7abbbbf7faf3986	m	gewachste verwitterte gemeißelte Kupferblock
+block.minecraft.waxed_weathered_copper	69216d1f1568fbeb	m	gewachste verwitterte Kupferblock
+block.minecraft.waxed_weathered_copper_bars	9640fc8663031e05	n	gewachste verwitterte Kupfergitter
+block.minecraft.waxed_weathered_copper_bulb	54550700d47b9138	f	gewachste verwitterte Kupferleuchte
+block.minecraft.waxed_weathered_copper_chain	07b4f49d50bf2ce9	f	gewachste verwitterte Kupferkette
+block.minecraft.waxed_weathered_copper_chest	ea227fccb2528bf2	f	gewachste verwitterte Kupfertruhe
+block.minecraft.waxed_weathered_copper_door	289f5faa3608895b	f	gewachste verwitterte Kupfertür
+block.minecraft.waxed_weathered_copper_golem_statue	c8f3ee22a0250af7	f	gewachste verwitterte Kupfergolemstatue
+block.minecraft.waxed_weathered_copper_grate	fe554042df0b5548	m	gewachste verwitterte Kupferrost
+block.minecraft.waxed_weathered_copper_lantern	cf44e43b0ae1b62e	f	gewachste verwitterte Kupferlaterne
+block.minecraft.waxed_weathered_copper_trapdoor	fa5019c271f59002	f	gewachste verwitterte Kupferfalltür
+block.minecraft.waxed_weathered_cut_copper	9b92076cab91d319	m	gewachste verwitterte geschnittene Kupferblock
+block.minecraft.waxed_weathered_cut_copper_slab	86c9eeb25cadedb2	f	gewachste verwitterte geschnittene Kupferstufe
+block.minecraft.waxed_weathered_cut_copper_stairs	f30e2bdc7c4f120e	f	gewachste verwitterte geschnittene Kupfertreppe
+block.minecraft.waxed_weathered_lightning_rod	159e7a2a3f473d61	m	gewachste verwitterte Blitzableiter
+block.minecraft.weathered_chiseled_copper	df5a749129307561	m	verwitterte gemeißelte Kupferblock
+block.minecraft.weathered_copper	790a93e81efc5e11	m	verwitterte Kupferblock
+block.minecraft.weathered_copper_bars	34f0708e2deb95af	n	verwitterte Kupfergitter
+block.minecraft.weathered_copper_bulb	94aaa138b6376b62	f	verwitterte Kupferleuchte
+block.minecraft.weathered_copper_chain	ad7980fc84051f2f	f	verwitterte Kupferkette
+block.minecraft.weathered_copper_chest	f9206d0f673e7d62	f	verwitterte Kupfertruhe
+block.minecraft.weathered_copper_door	f0936c6da47a31aa	f	verwitterte Kupfertür
+block.minecraft.weathered_copper_golem_statue	6b7a0cdd16970149	f	verwitterte Kupfergolemstatue
+block.minecraft.weathered_copper_grate	d6fec0b7f4b4d0aa	m	verwitterte Kupferrost
+block.minecraft.weathered_copper_lantern	3bf6a7dd54623c53	f	verwitterte Kupferlaterne
+block.minecraft.weathered_copper_trapdoor	f58278365b38add3	f	verwitterte Kupferfalltür
+block.minecraft.weathered_cut_copper	9cbdd8430d08bd1c	m	verwitterte geschnittene Kupferblock
+block.minecraft.weathered_cut_copper_slab	75ba2889f0dd5cb0	f	verwitterte geschnittene Kupferstufe
+block.minecraft.weathered_cut_copper_stairs	d7e30814dde430c3	f	verwitterte geschnittene Kupfertreppe
+block.minecraft.weathered_lightning_rod	20ac2dcd8801c751	m	verwitterte Blitzableiter
+block.minecraft.weeping_vines	7346b89dcde8a0ec	pl
+block.minecraft.weeping_vines_plant	7ba7f11334d1f567	f
+block.minecraft.wet_sponge	912c0fbc8cb0304e	m	nasse Schwamm
+block.minecraft.wheat	c1f57c638c786b77	f
+block.minecraft.white_banner	7ce55ba986dbd40d	n	weiße Banner
+block.minecraft.white_bed	8f2ceec235fb3565	n	weiße Bett
+block.minecraft.white_candle	e9508ff4434b49b7	f	weiße Kerze
+block.minecraft.white_candle_cake	cc22ac503f122580	m
+block.minecraft.white_carpet	d517a4a5d317e818	m	weiße Teppich
+block.minecraft.white_concrete	3d36afc3e5329b94	m	weiße Beton
+block.minecraft.white_concrete_powder	36b3009d676a7f9e	m	weiße Trockenbeton
+block.minecraft.white_concrete_slab	6b2fe1ca11903980	f	weiße Betonstufe
+block.minecraft.white_concrete_stairs	34ff028abe01bbb2	f	weiße Betontreppe
+block.minecraft.white_glazed_terracotta	3afec1e054324dab	f	weiße glasierte Keramik
+block.minecraft.white_shulker_box	d2e7f52deb42486d	f	weiße Shulker-Kiste
+block.minecraft.white_stained_glass	4d8430871df1ae4e	n	weiße Glas
+block.minecraft.white_stained_glass_pane	5a22e223292e37e3	f	weiße Glasscheibe
+block.minecraft.white_terracotta	caeb1de2b71f4973	f	weiße Keramik
+block.minecraft.white_tulip	c4c39a050c9472e7	f	weiße Tulpe
+block.minecraft.white_wool	9b33fc46bcb7ef3e	f	weiße Wolle
+block.minecraft.white_wool_slab	538f9995148665eb	f	weiße Wollstufe
+block.minecraft.white_wool_stairs	4530f8ab768cf2a0	f	weiße Wolltreppe
+block.minecraft.wildflowers	26a95288c0d7349f	pl
+block.minecraft.wither_rose	7d7902e5d4e6a8fc	f
+block.minecraft.wither_skeleton_skull	58102b4f703b428b	m
+block.minecraft.wither_skeleton_wall_skull	6aef42f4c355774e	m
+block.minecraft.yellow_banner	88f7c1e8da182adc	n	gelbe Banner
+block.minecraft.yellow_bed	f0d7cd2c994f8032	n	gelbe Bett
+block.minecraft.yellow_candle	b3cd2ca0a1628ced	f	gelbe Kerze
+block.minecraft.yellow_candle_cake	f61e6d899b569e72	m
+block.minecraft.yellow_carpet	15cfe913d80bf591	m	gelbe Teppich
+block.minecraft.yellow_concrete	45a9f5cef0b8f9f1	m	gelbe Beton
+block.minecraft.yellow_concrete_powder	0acd286bd05189be	m	gelbe Trockenbeton
+block.minecraft.yellow_concrete_slab	30694e93f4de4f98	f	gelbe Betonstufe
+block.minecraft.yellow_concrete_stairs	6cfd9d820bc7ba65	f	gelbe Betontreppe
+block.minecraft.yellow_glazed_terracotta	d3b4e42937994cb2	f	gelbe glasierte Keramik
+block.minecraft.yellow_poplar_leaves	0def2e86cee19e43	n	gelbe Pappellaub
+block.minecraft.yellow_shulker_box	75ac5ace348e63fb	f	gelbe Shulker-Kiste
+block.minecraft.yellow_stained_glass	7016cccd9628fac8	n	gelbe Glas
+block.minecraft.yellow_stained_glass_pane	262434f8ab776f5e	f	gelbe Glasscheibe
+block.minecraft.yellow_terracotta	346c4837bc424711	f	gelbe Keramik
+block.minecraft.yellow_wool	e1449ae05c1a45a6	f	gelbe Wolle
+block.minecraft.yellow_wool_slab	5f4fe639af53bf58	f	gelbe Wollstufe
+block.minecraft.yellow_wool_stairs	b81446b5637e444c	f	gelbe Wolltreppe
+block.minecraft.zombie_head	bd7deca49aa167f0	m
+block.minecraft.zombie_wall_head	3236f19a141d7e1d	m
+entity.minecraft.acacia_boat	78052d2496bde3d8	n
+entity.minecraft.acacia_chest_boat	cff18782155b748a	n
+entity.minecraft.allay	fc102668cad60842	m
+entity.minecraft.area_effect_cloud	5e9028432093123c	f
+entity.minecraft.armadillo	c49be1625342b8f2	n
+entity.minecraft.armor_stand	fd22bcdd075119e8	m
+entity.minecraft.arrow	f28f6a854ca481a4	m
+entity.minecraft.axolotl	dde3c8b179a1579b	m
+entity.minecraft.bamboo_chest_raft	8d837eed6d3ef520	n
+entity.minecraft.bamboo_raft	5efc8013b5a5c6e7	n
+entity.minecraft.bat	ac0f2dc54be49a74	f
+entity.minecraft.bee	49530e11d87d9589	f
+entity.minecraft.birch_boat	ec0bc7a61ec4eefd	n
+entity.minecraft.birch_chest_boat	760982a3f28086ba	n
+entity.minecraft.blaze	1f6aae53150d7859	f
+entity.minecraft.block_display	d054f33c19b68dc8	m
+entity.minecraft.boat	53510e0394449b45	n
+entity.minecraft.bogged	3381c3f833b1b248	n
+entity.minecraft.breeze	1733da65c7e6ac78	f
+entity.minecraft.breeze_wind_charge	a01f8b91434114eb	f
+entity.minecraft.camel	35bd3d8d11e7266f	n
+entity.minecraft.camel_husk	070d867f4bf620ff	n
+entity.minecraft.cat	cf95e1c70fb246cf	f
+entity.minecraft.cave_spider	4e6c7d634d2256bc	f
+entity.minecraft.cherry_boat	49964cbf7f7ad472	n
+entity.minecraft.cherry_chest_boat	945afda894084021	n
+entity.minecraft.chest_boat	8dae91ad59a34757	n
+entity.minecraft.chest_minecart	94950261eb32b316	f
+entity.minecraft.chicken	a2452e12544f0228	n
+entity.minecraft.cod	a9b3accb0a83b9d4	m
+entity.minecraft.command_block_minecart	37520f551ea6bbeb	f
+entity.minecraft.copper_golem	7e7c9436a772f89b	m
+entity.minecraft.cow	8d55bb870b658547	f
+entity.minecraft.creaking	cb4a21a993c07863	m
+entity.minecraft.creaking_transient	cb4a21a993c07863	m
+entity.minecraft.creeper	edcf837a324d27b4	m
+entity.minecraft.cushion	471a9afc28742f31	n
+entity.minecraft.dark_oak_boat	07503013dc5b1554	n
+entity.minecraft.dark_oak_chest_boat	0fc2c1e487f66a3d	n
+entity.minecraft.dolphin	ee03863b0151c37e	m
+entity.minecraft.donkey	cf798ea63b33c57a	m
+entity.minecraft.dragon_fireball	1216d8b097d2138f	f
+entity.minecraft.drowned	ce25f3eb24185261	m	Ertrunkene
+entity.minecraft.egg	830f841ab20e8dd4	n	geworfene Ei
+entity.minecraft.elder_guardian	786a8224456c6d87	m
+entity.minecraft.end_crystal	43463fdd7901fa55	m
+entity.minecraft.ender_dragon	240da454ac46bd4e	m
+entity.minecraft.ender_pearl	a6431ff6d40d22a0	f	geworfene Enderperle
+entity.minecraft.enderman	1bb6a56eb9c0b7ae	m
+entity.minecraft.evoker	661988d2761fe4d6	m
+entity.minecraft.evoker_fangs	6c90b49d8e48cede	pl
+entity.minecraft.experience_bottle	c8a17f13569d0e05	n	geworfene Erfahrungsfläschchen
+entity.minecraft.experience_orb	dd46a5f235fa0e58	f
+entity.minecraft.eye_of_ender	01dbccc4ae07b64a	n
+entity.minecraft.falling_block	8f1514af9dfbe77d	m	fallende Block
+entity.minecraft.fireball	dc319e6aba323349	f
+entity.minecraft.firework_rocket	64e4f5c1d10ad9be	f
+entity.minecraft.fishing_bobber	06419e2f5ac0ce62	m
+entity.minecraft.fox	7d9b210c44365a0c	m
+entity.minecraft.frog	e006d852a61a315f	m
+entity.minecraft.frostbite	ebeee839fcc58b28	m	Erfrorene
+entity.minecraft.furnace_minecart	591d73e802aa94e1	f
+entity.minecraft.ghast	657f74e68b6fbec9	m
+entity.minecraft.giant	a3c19851b6f350a8	m
+entity.minecraft.glow_item_frame	203e899677e4eae0	m
+entity.minecraft.glow_squid	a95cabeab528d158	m
+entity.minecraft.goat	25a3c519a74bfced	f
+entity.minecraft.guardian	68c58b6be2aab858	m
+entity.minecraft.happy_ghast	155baef9f0cb6fc8	m	glückliche Ghast
+entity.minecraft.hoglin	c6eb2054a4884bbf	m
+entity.minecraft.hopper_minecart	3198fc978cd70e21	f
+entity.minecraft.horse	954f0a2d53ee0f5d	n
+entity.minecraft.husk	42f6ac381b804f72	m
+entity.minecraft.ice_ball	e253d8b6a31f66b2	m
+entity.minecraft.illusioner	bec39dcc3c94d53a	m
+entity.minecraft.interaction	1f7257b166d393eb	n
+entity.minecraft.iron_golem	f442ca61d0094280	m
+entity.minecraft.item	72e2f33582444134	m
+entity.minecraft.item_display	51fc57837eb9b1d4	m
+entity.minecraft.item_frame	923377084e8f6680	m
+entity.minecraft.jungle_boat	80481a8c71879c4a	n
+entity.minecraft.jungle_chest_boat	57085f46075258a9	n
+entity.minecraft.killer_bunny	1a2d46cf17a871ab	bare
+entity.minecraft.leash_knot	fc2065b915525f15	m
+entity.minecraft.lightning_bolt	ca6744f733d57827	m
+entity.minecraft.lingering_potion	79a606e96a2d45ce	m
+entity.minecraft.llama	7e7c621a3034cc7c	n
+entity.minecraft.llama_spit	31dafc85aa6af0a3	f
+entity.minecraft.magma_cube	8cc6d95dd1e0825e	m
+entity.minecraft.mangrove_boat	f4dbff3de869d676	n
+entity.minecraft.mangrove_chest_boat	75f606e7dd59df6b	n
+entity.minecraft.mannequin	2fd90e7e7b3eb02b	f
+entity.minecraft.marker	13ce08699c85c1f2	m
+entity.minecraft.minecart	12593033bc5d791a	f
+entity.minecraft.mule	c9a8c7ebe871c48b	n
+entity.minecraft.nautilus	414c90be7fed62c4	m
+entity.minecraft.oak_boat	27455599534e22ac	n
+entity.minecraft.oak_chest_boat	fa85a2bbf1c2c3ab	n
+entity.minecraft.ocelot	2b06d4dfe707406c	m
+entity.minecraft.ominous_item_spawner	62d5fe4267b81874	m	unheilvolle Gegenstands-Spawner
+entity.minecraft.painting	ca540a56b86331e3	n
+entity.minecraft.pale_oak_boat	bc8295a3c872fc03	n
+entity.minecraft.pale_oak_chest_boat	27ab364e88ccad71	n
+entity.minecraft.panda	f7d9ea7f39806352	m
+entity.minecraft.parched	2925328df7b1064f	m	Vertrocknete
+entity.minecraft.parrot	a9fd2c0ce8bf822f	m
+entity.minecraft.phantom	08b6a3efc2b5fe15	n
+entity.minecraft.pig	acb514d5dc40df09	n
+entity.minecraft.piglin	a01ee8955774216d	m
+entity.minecraft.piglin_brute	a5eff3d0366932e5	m
+entity.minecraft.pillager	79d63c548f529909	m
+entity.minecraft.polar_bear	07d0883a786fefcf	m
+entity.minecraft.poplar_boat	471c54bdd04348dc	n
+entity.minecraft.poplar_chest_boat	a5174217d7f3c73e	n
+entity.minecraft.potion	183a3ab5ab0b880e	m
+entity.minecraft.pufferfish	71f792627e3329fc	m
+entity.minecraft.rabbit	a9ff2e4de292f12b	n
+entity.minecraft.ravager	50e6f97be40d9cff	m
+entity.minecraft.salmon	4506aedcb1c2e0ef	m
+entity.minecraft.sheep	38bf5d085dbef67b	n
+entity.minecraft.shulker	0601adfcd68b70ea	m
+entity.minecraft.shulker_bullet	f7eea23c04ea2014	n
+entity.minecraft.silverfish	6094532e68369a60	n
+entity.minecraft.skeleton	8f9983055e1cd882	n
+entity.minecraft.skeleton_horse	556b00c2b2f6a862	n
+entity.minecraft.slime	8288d98dcedb540d	m
+entity.minecraft.small_fireball	5812d106a48a91a2	f	kleine Feuerkugel
+entity.minecraft.sniffer	2c6d3c6a0e078888	m
+entity.minecraft.snow_golem	638220560f3ed91e	m
+entity.minecraft.snowball	655e68be9719aa15	m
+entity.minecraft.spawner_minecart	b1fd79b3dc15cc72	f
+entity.minecraft.spectral_arrow	34fb0ae9a46a0229	m
+entity.minecraft.spider	67f17cffae0b6385	f
+entity.minecraft.splash_potion	5977b07f8ae4e4c6	m
+entity.minecraft.spruce_boat	3fa7460621e2d84d	n
+entity.minecraft.spruce_chest_boat	d5524b77837c0270	n
+entity.minecraft.squid	2ce4a5a3df94427a	m
+entity.minecraft.stray	09599e86d441a868	m
+entity.minecraft.strider	e64d35c39e58934e	m
+entity.minecraft.sulfur_cube	59af5cfe4896cf63	m
+entity.minecraft.tadpole	16844871dd42e2f0	f
+entity.minecraft.text_display	ab6d0fa6b7952732	m
+entity.minecraft.tnt	a7cafd3d5512f47d	n	gezündete TNT
+entity.minecraft.tnt_minecart	2561c7a6218f31f6	f
+entity.minecraft.trader_llama	9955f7cbb297e4ed	n
+entity.minecraft.trident	867dea7d97291592	m
+entity.minecraft.tropical_fish	d8259ed4ea64bfa6	m
+entity.minecraft.turtle	e3ab9b19e26a4d1e	f
+entity.minecraft.vex	b41ed1984d13d297	m
+entity.minecraft.villager	d05ba3515d350a05	m
+entity.minecraft.vindicator	a26fac894a52e07a	m
+entity.minecraft.wandering_trader	5979a9d89485d32e	m	fahrende Händler
+entity.minecraft.warden	0e826ef46c45fc34	m
+entity.minecraft.wind_charge	a01f8b91434114eb	f
+entity.minecraft.witch	eafaf309b341be6a	f
+entity.minecraft.wither	cfb7f602aa54a062	m
+entity.minecraft.wither_skeleton	b831917261a4ae5d	n
+entity.minecraft.wither_skull	e788d61e800068fc	m
+entity.minecraft.wolf	ea858afbf837aae7	m
+entity.minecraft.zoglin	14897f4602efc76b	m
+entity.minecraft.zombie	4c876e938c74ff4d	m
+entity.minecraft.zombie_horse	e67c0bce8b7241a8	n
+entity.minecraft.zombie_nautilus	c39967e010650495	m
+entity.minecraft.zombie_villager	2105b64429003666	m
+entity.minecraft.zombified_piglin	2f754f442b9b6c25	m	zombifizierte Piglin
+item.minecraft.abandoned_camp_map	f5551a6d7ed0df33	f
+item.minecraft.abandoned_campsite_map	c9d5bba59fa6d25c	f
+item.minecraft.acacia_boat	78052d2496bde3d8	n
+item.minecraft.acacia_chest_boat	cff18782155b748a	n
+item.minecraft.allay_spawn_egg	5f9c7d89427feb79	n
+item.minecraft.amethyst_shard	f5ba1f2752a0c6d1	f
+item.minecraft.ancient_city_map	cc0e1e95df02c610	f
+item.minecraft.angler_pottery_shard	2c49ee984d515ee3	f
+item.minecraft.angler_pottery_sherd	2c49ee984d515ee3	f
+item.minecraft.apple	c55dcf4319da59a3	m
+item.minecraft.archer_pottery_shard	3071e04e6f6ca85c	f
+item.minecraft.archer_pottery_sherd	3071e04e6f6ca85c	f
+item.minecraft.armadillo_scute	517d053f5cae5c12	n
+item.minecraft.armadillo_spawn_egg	f5d4597d93ed40ec	n
+item.minecraft.armor_stand	fd22bcdd075119e8	m
+item.minecraft.arms_up_pottery_shard	4686778fc21f40fa	f
+item.minecraft.arms_up_pottery_sherd	4686778fc21f40fa	f
+item.minecraft.arrow	f28f6a854ca481a4	m
+item.minecraft.axolotl_bucket	3b777133bb69f009	m
+item.minecraft.axolotl_spawn_egg	994c1c0691f68dff	n
+item.minecraft.baked_potato	98bb045e8940409a	f
+item.minecraft.bamboo_chest_raft	8d837eed6d3ef520	n
+item.minecraft.bamboo_raft	5efc8013b5a5c6e7	n
+item.minecraft.bat_spawn_egg	51ac144a480c0ddd	n
+item.minecraft.bee_spawn_egg	461338a02828b075	n
+item.minecraft.beef	9010673f562f5746	n	rohe Rindfleisch
+item.minecraft.beetroot	17b1adb417880d51	f	rote Bete
+item.minecraft.beetroot_seeds	91f28945c9ce1968	pl
+item.minecraft.beetroot_soup	f819d6b1f1ae6eb3	m
+item.minecraft.birch_boat	ec0bc7a61ec4eefd	n
+item.minecraft.birch_chest_boat	760982a3f28086ba	n
+item.minecraft.black_bundle	8bc2f8e19bf3c164	n	schwarze Bündel
+item.minecraft.black_cushion	62a636198ddc4b98	n	schwarze Kissen
+item.minecraft.black_dye	17c3f2fc601e7f0e	m	schwarze Farbstoff
+item.minecraft.black_harness	f9099e344c1cfa77	n	schwarze Geschirr
+item.minecraft.blade_pottery_shard	78c4f582a77906e1	f
+item.minecraft.blade_pottery_sherd	78c4f582a77906e1	f
+item.minecraft.blaze_powder	437906cd5eb7a291	m
+item.minecraft.blaze_rod	a46da03131c8fd41	f
+item.minecraft.blaze_spawn_egg	611f68e4426534fe	n
+item.minecraft.blue_bundle	e727ccba8a9a6522	n	blaue Bündel
+item.minecraft.blue_cushion	7e077324cfc11cae	n	blaue Kissen
+item.minecraft.blue_dye	858fb0c7d81d1260	m	blaue Farbstoff
+item.minecraft.blue_egg	15bba454ceb734d8	n	blaue Ei
+item.minecraft.blue_harness	62fa32f1b5911dfe	n	blaue Geschirr
+item.minecraft.bogged_spawn_egg	42cdea92ef03d175	n
+item.minecraft.bolt_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.bone	036779aed5c39ab0	m
+item.minecraft.bone_meal	a0674cc87bde02fe	n
+item.minecraft.book	5f36321c429928f4	n
+item.minecraft.bordure_indented_banner_pattern	d72aec3968b5b517	f
+item.minecraft.bow	2bc292589f45163d	m
+item.minecraft.bowl	5244656bb20decad	f
+item.minecraft.bread	ef53751671e52199	n
+item.minecraft.breeze_rod	872fad33fd75fb60	f
+item.minecraft.breeze_spawn_egg	e864b879d81b8465	n
+item.minecraft.brewer_pottery_shard	ede3ea2a3e0a06b0	f
+item.minecraft.brewer_pottery_sherd	ede3ea2a3e0a06b0	f
+item.minecraft.brewing_stand	086f8b7fa849954b	m
+item.minecraft.brick	cbf1f8874f40f975	m
+item.minecraft.brown_bundle	716d871fee7fa6e6	n	braune Bündel
+item.minecraft.brown_cushion	26bff0e060f3fafd	n	braune Kissen
+item.minecraft.brown_dye	0c4d231afbf820f3	m	braune Farbstoff
+item.minecraft.brown_egg	1abe242e110b2b06	n	braune Ei
+item.minecraft.brown_harness	55b0dafe8a451d3f	n	braune Geschirr
+item.minecraft.brush	7a33cf442e60bf20	m
+item.minecraft.bucket	05ffc5ee879c371f	m
+item.minecraft.bundle	f3a35193fc04b0ea	n
+item.minecraft.buried_ancient_city_map	cc0e1e95df02c610	f
+item.minecraft.buried_mineshaft_map	35bc61c5c18f8f21	f
+item.minecraft.buried_treasure_map	ca6d36fe41411a31	f
+item.minecraft.buried_trial_chambers_map	33d55e2910102aad	f
+item.minecraft.burn_pottery_shard	b580fc55aa1f40d3	f
+item.minecraft.burn_pottery_sherd	b580fc55aa1f40d3	f
+item.minecraft.camel_husk_spawn_egg	d2a3a130eb428212	n
+item.minecraft.camel_spawn_egg	8b5a8de31916e1f1	n
+item.minecraft.carrot	303813110b54413e	f
+item.minecraft.carrot_on_a_stick	8d76f1e91268737b	f
+item.minecraft.cat_spawn_egg	20a6971d1c7d7e08	n
+item.minecraft.cauldron	c81eccaf20934088	m
+item.minecraft.cave_spider_spawn_egg	f284292502a0a07e	n
+item.minecraft.chainmail_boots	51f0500f12d4513b	pl
+item.minecraft.chainmail_chestplate	42093bcc1ed09a4d	n
+item.minecraft.chainmail_helmet	5116adac6c36865d	f
+item.minecraft.chainmail_leggings	8fb6b605763f0247	f
+item.minecraft.charcoal	5487d292425c4070	f
+item.minecraft.cherry_boat	49964cbf7f7ad472	n
+item.minecraft.cherry_chest_boat	945afda894084021	n
+item.minecraft.chest_minecart	94950261eb32b316	f
+item.minecraft.chicken	fb55b8ba31c6a9cc	n	rohe Hühnchen
+item.minecraft.chicken_spawn_egg	2c1e1d2762ad0a3f	n
+item.minecraft.chorus_fruit	c1c307005bead6cd	f
+item.minecraft.clay_ball	bc3d34cb4316432d	m
+item.minecraft.clock	4221b9b808159cb2	f
+item.minecraft.coal	4052ed02e1b83bbb	f
+item.minecraft.coast_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.cocoa_beans	e48a1106979b5287	pl
+item.minecraft.cod	ee65acb6af4f0a02	m	rohe Kabeljau
+item.minecraft.cod_bucket	81bbffb069d028fd	m
+item.minecraft.cod_spawn_egg	193fc6ddbf7bf093	n
+item.minecraft.command_block_minecart	37520f551ea6bbeb	f
+item.minecraft.compass	47645c0ee9bb3c52	m
+item.minecraft.cooked_beef	1df249fb3a6c118e	n
+item.minecraft.cooked_chicken	f4a6db146ad86568	n	gebratene Hühnchen
+item.minecraft.cooked_cod	37ddb477ece914b9	m	gebratene Kabeljau
+item.minecraft.cooked_mutton	36a374f49219f4c5	n	gebratene Hammelfleisch
+item.minecraft.cooked_porkchop	92ba2cfbf09aa519	n	gebratene Schweinefleisch
+item.minecraft.cooked_rabbit	78308c09408c5854	n	gebratene Kaninchen
+item.minecraft.cooked_salmon	83260769a65c3e3a	m	gebratene Lachs
+item.minecraft.cookie	42f3f7e9341ee529	m
+item.minecraft.copper_axe	1b79f9c532ff6933	f
+item.minecraft.copper_boots	d6a9186d6bef0f1a	pl
+item.minecraft.copper_chestplate	666e5f884837addb	m
+item.minecraft.copper_golem_spawn_egg	09ad965f7e7c91db	n
+item.minecraft.copper_helmet	a8fbca63e78478dc	m
+item.minecraft.copper_hoe	1d6e1d5efc90406d	f
+item.minecraft.copper_horse_armor	4d4f73806afee532	m	kupferne Rossharnisch
+item.minecraft.copper_ingot	29a2f68fe991de95	m
+item.minecraft.copper_leggings	0f631ada22a6de70	m
+item.minecraft.copper_nautilus_armor	2a2264168f6f35d3	m	kupferne Nautiluspanzer
+item.minecraft.copper_nugget	0d7027b26a8f0b53	m
+item.minecraft.copper_pickaxe	3e000105e63e195e	f
+item.minecraft.copper_shovel	a563ee7d9c82e184	f
+item.minecraft.copper_spear	baa38946311ed99b	m
+item.minecraft.copper_sword	296cc6601865584f	n
+item.minecraft.cow_spawn_egg	84b1d05dc7803344	n
+item.minecraft.creaking_spawn_egg	dafc529266b261a1	n
+item.minecraft.creeper_banner_pattern	cba58ab494ca963c	f
+item.minecraft.creeper_spawn_egg	5ed1dfb328d1c8d5	n
+item.minecraft.crossbow	8725a9286a55d25c	f
+item.minecraft.cyan_bundle	78c2b3651b7d85b0	n	türkise Bündel
+item.minecraft.cyan_cushion	9738e0370cb7e6b1	n	türkise Kissen
+item.minecraft.cyan_dye	28259190bd5076bd	m	türkise Farbstoff
+item.minecraft.cyan_harness	12af40d916ef5ee8	n	türkise Geschirr
+item.minecraft.danger_pottery_shard	2986e700ee823fe7	f
+item.minecraft.danger_pottery_sherd	2986e700ee823fe7	f
+item.minecraft.dark_oak_boat	07503013dc5b1554	n
+item.minecraft.dark_oak_chest_boat	0fc2c1e487f66a3d	n
+item.minecraft.debug_stick	5759f82d6448999d	m
+item.minecraft.desert_pyramid_map	bdbfcf0a64d202f2	f
+item.minecraft.desert_village_map	d81ab8c94e4f4e34	f
+item.minecraft.diamond	a5181bf31d0aebba	m
+item.minecraft.diamond_axe	6f8c4aeb221bd659	f
+item.minecraft.diamond_boots	a241d625ce170980	pl
+item.minecraft.diamond_chestplate	93afb15a363c4899	m
+item.minecraft.diamond_helmet	91ff8ab407e54a87	m
+item.minecraft.diamond_hoe	9a3887ebec171aae	f
+item.minecraft.diamond_horse_armor	d8931433a7fc45fd	m	diamantene Rossharnisch
+item.minecraft.diamond_leggings	8a689475e6b312bf	m
+item.minecraft.diamond_nautilus_armor	bcaf8e0987c93e7b	m	diamantene Nautiluspanzer
+item.minecraft.diamond_pickaxe	21ac28b900ffca88	f
+item.minecraft.diamond_shovel	d26430b4ef7c2141	f
+item.minecraft.diamond_spear	2e40f5523719d525	m
+item.minecraft.diamond_sword	3a12c78d416489a3	n
+item.minecraft.disc_fragment_5	6daddad11f1eb4fc	n
+item.minecraft.dolphin_spawn_egg	a3175d40025cc180	n
+item.minecraft.donkey_spawn_egg	2698ec601a1732b3	n
+item.minecraft.dragon_breath	0d0ba93d630a2fa6	m
+item.minecraft.dried_kelp	0cd6bf1ec9280f22	m	getrocknete Seetang
+item.minecraft.drowned_spawn_egg	b209e70a48836449	n
+item.minecraft.dune_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.echo_shard	1bd3f3d437e30c77	f
+item.minecraft.egg	a252f7aeeb243472	n
+item.minecraft.elder_guardian_spawn_egg	c2997131afb22447	n
+item.minecraft.elytra	9e267369f5f62daf	pl
+item.minecraft.emerald	c51dd1eec5aba34a	m
+item.minecraft.enchanted_book	8b3b73b46fca1544	n	verzauberte Buch
+item.minecraft.enchanted_golden_apple	b3f33c96942c9373	m	verzauberte goldene Apfel
+item.minecraft.end_crystal	43463fdd7901fa55	m
+item.minecraft.ender_dragon_spawn_egg	571fd85f2290c8d7	n
+item.minecraft.ender_eye	01dbccc4ae07b64a	n
+item.minecraft.ender_pearl	5a9e3e277a67754f	f
+item.minecraft.enderman_spawn_egg	2df8570162ec51ac	n
+item.minecraft.endermite_spawn_egg	9de6110c53ffd451	n
+item.minecraft.evoker_spawn_egg	b6c3af5a168cf497	n
+item.minecraft.experience_bottle	d337f69eab2bf809	n
+item.minecraft.explorer_pottery_shard	41bcfcd77d86a489	f
+item.minecraft.explorer_pottery_sherd	41bcfcd77d86a489	f
+item.minecraft.eye_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.feather	8d0a36e2d012c7b2	f
+item.minecraft.fermented_spider_eye	1f94222abefd0910	n	fermentierte Spinnenauge
+item.minecraft.field_masoned_banner_pattern	b92e1182e81ad972	f
+item.minecraft.filled_map	36a8c4994c64ec8c	f
+item.minecraft.fire_charge	dc319e6aba323349	f
+item.minecraft.firework_rocket	64e4f5c1d10ad9be	f
+item.minecraft.firework_star	c2eb2fad2ab53e51	m
+item.minecraft.fishing_rod	0160733d2828347f	f
+item.minecraft.flint	e34afeb6f1846857	m
+item.minecraft.flint_and_steel	44e741f851f490d3	n
+item.minecraft.flow_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.flow_banner_pattern	cba58ab494ca963c	f
+item.minecraft.flow_pottery_sherd	470764283be392ab	f
+item.minecraft.flower_banner_pattern	cba58ab494ca963c	f
+item.minecraft.flower_pot	2d45bc761a4d9f5b	m
+item.minecraft.fox_spawn_egg	118f518d9fb5989e	n
+item.minecraft.friend_pottery_shard	e7a160fd6e1ec3a1	f
+item.minecraft.friend_pottery_sherd	e7a160fd6e1ec3a1	f
+item.minecraft.frog_spawn_egg	cffd3a13e6d46530	n
+item.minecraft.frostbite_spawn_egg	5d64e141ef665552	n
+item.minecraft.furnace_minecart	591d73e802aa94e1	f
+item.minecraft.ghast_spawn_egg	e55e269fe2e8a7af	n
+item.minecraft.ghast_tear	3a6bb7c5dc318158	f
+item.minecraft.glass_bottle	babb199240e9efaf	f
+item.minecraft.glistering_melon_slice	969d63172e39f224	f	glitzernde Melonenscheibe
+item.minecraft.globe_banner_pattern	cba58ab494ca963c	f
+item.minecraft.glow_berries	5100ebe703a61faf	pl
+item.minecraft.glow_ink_sac	878392b5309c4863	m
+item.minecraft.glow_item_frame	203e899677e4eae0	m
+item.minecraft.glow_squid_spawn_egg	d18818cad8b99935	n
+item.minecraft.glowstone_dust	db286943336515a8	m
+item.minecraft.goat_horn	077b3a8c0c3d8f5c	n
+item.minecraft.goat_spawn_egg	b96d1bfa8806abd0	n
+item.minecraft.gold_ingot	9ef8e1da9912c3a4	m
+item.minecraft.gold_nugget	8f26543d26be30f5	m
+item.minecraft.golden_apple	941cc0c018d3c4dd	m	goldene Apfel
+item.minecraft.golden_axe	57b0bded7097873f	f
+item.minecraft.golden_boots	ccf177eb85916ac7	pl
+item.minecraft.golden_carrot	83e426c9a2f3ca5c	f	goldene Karotte
+item.minecraft.golden_chestplate	6e9e8cc2768efe72	m
+item.minecraft.golden_helmet	f56ec4598a72a941	m
+item.minecraft.golden_hoe	23e26f2b18340dee	f
+item.minecraft.golden_horse_armor	df2ce2880cce17de	m	goldene Rossharnisch
+item.minecraft.golden_leggings	97f5bd65d0af9427	m
+item.minecraft.golden_nautilus_armor	c298967dee39afd7	m	goldene Nautiluspanzer
+item.minecraft.golden_pickaxe	af0cd0016aa86ab0	f
+item.minecraft.golden_shovel	84448764be32a748	f
+item.minecraft.golden_spear	3dc080e5d6defb46	m
+item.minecraft.golden_sword	7c40e56d203fb92e	n
+item.minecraft.gray_bundle	54cca4f1a9d386ba	n	graue Bündel
+item.minecraft.gray_cushion	31073124809f69b8	n	graue Kissen
+item.minecraft.gray_dye	745af1c5e7e54ab6	m	graue Farbstoff
+item.minecraft.gray_harness	a3867e87e715d48a	n	graue Geschirr
+item.minecraft.green_bundle	ba37ba9a952e4d85	n	grüne Bündel
+item.minecraft.green_cushion	582f29d33477a942	n	grüne Kissen
+item.minecraft.green_dye	02d01dedfbe294a0	m	grüne Farbstoff
+item.minecraft.green_harness	2ca5917de3c55935	n	grüne Geschirr
+item.minecraft.guardian_spawn_egg	f01ab706e1fdf074	n
+item.minecraft.gunpowder	819335b282de82dc	n
+item.minecraft.guster_banner_pattern	cba58ab494ca963c	f
+item.minecraft.guster_pottery_sherd	485fb375f695ea91	f
+item.minecraft.happy_ghast_spawn_egg	1582daae6789b3b9	n
+item.minecraft.harness	2df73e3d079f770e	n
+item.minecraft.heart_of_the_sea	340af68bd99589f2	n
+item.minecraft.heart_pottery_shard	0775b20b284b2131	f
+item.minecraft.heart_pottery_sherd	0775b20b284b2131	f
+item.minecraft.heartbreak_pottery_shard	c1b5f782a7abd096	f
+item.minecraft.heartbreak_pottery_sherd	c1b5f782a7abd096	f
+item.minecraft.hoglin_spawn_egg	02a9bef312053649	n
+item.minecraft.honey_bottle	ca12756cc9720e8f	f
+item.minecraft.honeycomb	201309892a3fabf5	f
+item.minecraft.hopper_minecart	3198fc978cd70e21	f
+item.minecraft.horse_spawn_egg	8d7dc4f5a3d2f6ae	n
+item.minecraft.host_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.howl_pottery_shard	1de6cb816fe81420	f
+item.minecraft.howl_pottery_sherd	1de6cb816fe81420	f
+item.minecraft.husk_spawn_egg	8c4174df5477ea09	n
+item.minecraft.ice_ball	d6ea5502485e3f32	f
+item.minecraft.ink_sac	10937fa62b12e9d9	m
+item.minecraft.iron_axe	a45c6e445da60862	f
+item.minecraft.iron_boots	0aef079759557827	pl
+item.minecraft.iron_chestplate	7763cf4837948236	m
+item.minecraft.iron_golem_spawn_egg	9236d0ac941e7a94	n
+item.minecraft.iron_helmet	9f71f11c740b94aa	m
+item.minecraft.iron_hoe	94fad9f80b7a0bbb	f
+item.minecraft.iron_horse_armor	1227f88d3d609d35	m	eiserne Rossharnisch
+item.minecraft.iron_ingot	8dbb164a178b48c7	m
+item.minecraft.iron_leggings	3186a2bb16326057	m
+item.minecraft.iron_nautilus_armor	a5cb161f468f8f12	m	eiserne Nautiluspanzer
+item.minecraft.iron_nugget	2ca3a449262ce579	m
+item.minecraft.iron_pickaxe	c37c4c0ec689a0ac	f
+item.minecraft.iron_shovel	b5b806a7c2bfcf8f	f
+item.minecraft.iron_spear	c9fbecbf4782ffc8	m
+item.minecraft.iron_sword	e09589be288dd54e	n
+item.minecraft.item_frame	923377084e8f6680	m
+item.minecraft.jungle_boat	80481a8c71879c4a	n
+item.minecraft.jungle_chest_boat	57085f46075258a9	n
+item.minecraft.jungle_explorer_map	22f31a00c8630dd3	f
+item.minecraft.jungle_pyramid_map	22c8d4037dfcd353	f
+item.minecraft.knowledge_book	f6cced0c84795945	n
+item.minecraft.lapis_lazuli	e3b23f4ff83fc0a2	m
+item.minecraft.lava_bucket	104dbb681f90acb8	m
+item.minecraft.lead	ffc8ef9dd15549d2	f
+item.minecraft.leather	0a619794671031f7	n
+item.minecraft.leather_boots	d404a5f80da22ceb	pl
+item.minecraft.leather_chestplate	cfba489ecd8a4343	f
+item.minecraft.leather_helmet	010b948432a79e2a	f
+item.minecraft.leather_horse_armor	34285254a953c0a2	m	lederne Rossharnisch
+item.minecraft.leather_leggings	1a1016729d1273d6	f
+item.minecraft.light_blue_bundle	e7a6a5bd5dc6be96	n	hellblaue Bündel
+item.minecraft.light_blue_cushion	41787696487751ac	n	hellblaue Kissen
+item.minecraft.light_blue_dye	6820803d25eb1870	m	hellblaue Farbstoff
+item.minecraft.light_blue_harness	720b031dc0110300	n	hellblaue Geschirr
+item.minecraft.light_gray_bundle	608383bec72c5551	n	hellgraue Bündel
+item.minecraft.light_gray_cushion	404d30a25e473edf	n	hellgraue Kissen
+item.minecraft.light_gray_dye	ddcffda7df71669a	m	hellgraue Farbstoff
+item.minecraft.light_gray_harness	1e4e9eb75e91ad35	n	hellgraue Geschirr
+item.minecraft.lime_bundle	cc36bd314907ee12	n	hellgrüne Bündel
+item.minecraft.lime_cushion	88d714bb39d0560a	n	hellgrüne Kissen
+item.minecraft.lime_dye	9e4bbd42809e18bd	m	hellgrüne Farbstoff
+item.minecraft.lime_harness	ea6e4d6e4f01d740	n	hellgrüne Geschirr
+item.minecraft.lingering_potion	79a606e96a2d45ce	m
+item.minecraft.lingering_potion.effect.awkward	c1a2c220b99c753e	m	seltsame Verweiltrank
+item.minecraft.lingering_potion.effect.empty	b81b99377e624ad9	m	nicht braubare Verweiltrank
+item.minecraft.lingering_potion.effect.fire_resistance	791e87140a64dde3	m
+item.minecraft.lingering_potion.effect.freezing	6620bf5ef94220ad	m
+item.minecraft.lingering_potion.effect.harming	90341424cf3fa8d9	m
+item.minecraft.lingering_potion.effect.healing	6c5273db2da6c714	m
+item.minecraft.lingering_potion.effect.infested	8f8b1c488eeb18b9	m
+item.minecraft.lingering_potion.effect.invisibility	532340a45084fdd2	m
+item.minecraft.lingering_potion.effect.leaping	2d639c7d03a69491	m
+item.minecraft.lingering_potion.effect.levitation	505a6bf57aea4751	m
+item.minecraft.lingering_potion.effect.luck	bc2786cf121b305a	m
+item.minecraft.lingering_potion.effect.mundane	b50b1979ad01c1cf	m	gewöhnliche Verweiltrank
+item.minecraft.lingering_potion.effect.night_vision	9de9fca86f9214d3	m
+item.minecraft.lingering_potion.effect.oozing	f728d1692e14d7c5	m
+item.minecraft.lingering_potion.effect.poison	670824a9f5537231	m
+item.minecraft.lingering_potion.effect.regeneration	160708ce9c28765c	m
+item.minecraft.lingering_potion.effect.slow_falling	06bd9e8cd10cdd01	m
+item.minecraft.lingering_potion.effect.slowness	20f6facee53887e6	m
+item.minecraft.lingering_potion.effect.strength	5c8e3f0941aa88f2	m
+item.minecraft.lingering_potion.effect.swiftness	04c7006e3db9a599	m
+item.minecraft.lingering_potion.effect.thick	f93f00b2e838a7be	m	dickflüssige Verweiltrank
+item.minecraft.lingering_potion.effect.turtle_master	7b30c33bb2251236	m
+item.minecraft.lingering_potion.effect.water	8b5e9c17f69b26fd	f	verweilende Wasserflasche
+item.minecraft.lingering_potion.effect.water_breathing	5c20408b15293865	m
+item.minecraft.lingering_potion.effect.weakness	d9d3b03ad241987a	m
+item.minecraft.lingering_potion.effect.weaving	e53967240177b5f0	m
+item.minecraft.lingering_potion.effect.wind_charged	cc73262c7f2b964d	m
+item.minecraft.llama_spawn_egg	013f5afe14388342	n
+item.minecraft.lodestone_compass	37aecb5afddfc725	m
+item.minecraft.mace	de92464f4bfb1f47	m
+item.minecraft.magenta_bundle	2c592a3ce86ce4f4	n	magenta Bündel
+item.minecraft.magenta_cushion	b066c95a28362273	n	magenta Kissen
+item.minecraft.magenta_dye	5915cc2a74a2e67c	m	magenta Farbstoff
+item.minecraft.magenta_harness	3717147ae2d128b8	n	magenta Geschirr
+item.minecraft.magma_cream	be822e0cc36b6e89	f
+item.minecraft.magma_cube_spawn_egg	3be8f529a351bc44	n
+item.minecraft.mangrove_boat	f4dbff3de869d676	n
+item.minecraft.mangrove_chest_boat	75f606e7dd59df6b	n
+item.minecraft.map	a51f39ec81018447	f	leere Karte
+item.minecraft.melon_seeds	2f5f1064d2e3993a	pl
+item.minecraft.melon_slice	883c54722b333669	f
+item.minecraft.milk_bucket	6108b4a87f0aa3e3	m
+item.minecraft.minecart	12593033bc5d791a	f
+item.minecraft.miner_pottery_shard	ac052e0883897f0f	f
+item.minecraft.miner_pottery_sherd	ac052e0883897f0f	f
+item.minecraft.mineshaft_map	35bc61c5c18f8f21	f
+item.minecraft.mojang_banner_pattern	cba58ab494ca963c	f
+item.minecraft.mooshroom_spawn_egg	55105363b5aac5e3	n
+item.minecraft.mourner_pottery_shard	ccfb7b9c4b12559c	f
+item.minecraft.mourner_pottery_sherd	ccfb7b9c4b12559c	f
+item.minecraft.mule_spawn_egg	75e67fe6822bbdba	n
+item.minecraft.mushroom_stew	6137c9b7a1d2a718	f
+item.minecraft.music_disc_11	90f91880890cb3f3	f
+item.minecraft.music_disc_13	90f91880890cb3f3	f
+item.minecraft.music_disc_5	90f91880890cb3f3	f
+item.minecraft.music_disc_blocks	90f91880890cb3f3	f
+item.minecraft.music_disc_bounce	90f91880890cb3f3	f
+item.minecraft.music_disc_cat	90f91880890cb3f3	f
+item.minecraft.music_disc_chirp	90f91880890cb3f3	f
+item.minecraft.music_disc_creator	90f91880890cb3f3	f
+item.minecraft.music_disc_creator_music_box	90f91880890cb3f3	f
+item.minecraft.music_disc_far	90f91880890cb3f3	f
+item.minecraft.music_disc_flurry	90f91880890cb3f3	f
+item.minecraft.music_disc_lava_chicken	90f91880890cb3f3	f
+item.minecraft.music_disc_mall	90f91880890cb3f3	f
+item.minecraft.music_disc_mellohi	90f91880890cb3f3	f
+item.minecraft.music_disc_otherside	90f91880890cb3f3	f
+item.minecraft.music_disc_pigstep	90f91880890cb3f3	f
+item.minecraft.music_disc_precipice	90f91880890cb3f3	f
+item.minecraft.music_disc_relic	90f91880890cb3f3	f
+item.minecraft.music_disc_stal	90f91880890cb3f3	f
+item.minecraft.music_disc_strad	90f91880890cb3f3	f
+item.minecraft.music_disc_tears	90f91880890cb3f3	f
+item.minecraft.music_disc_wait	90f91880890cb3f3	f
+item.minecraft.music_disc_ward	90f91880890cb3f3	f
+item.minecraft.mutton	75bb16a26a6b94d0	n	rohe Hammelfleisch
+item.minecraft.name_tag	847e85538f18bcf6	n
+item.minecraft.nautilus_shell	5b4363edc4802d9d	f
+item.minecraft.nautilus_spawn_egg	d133dfcb232f5256	n
+item.minecraft.nether_brick	ea3adf08faf5d3e0	m
+item.minecraft.nether_star	bc8ac98d2be240b9	m
+item.minecraft.nether_wart	5ecc98203ae27e6c	f
+item.minecraft.netherite_axe	a8bc9b8d64c54272	f
+item.minecraft.netherite_boots	94b0c15c9543b885	pl
+item.minecraft.netherite_chestplate	cd2f612b1fe5dd66	m
+item.minecraft.netherite_helmet	88465b6f1d970bb7	m
+item.minecraft.netherite_hoe	a293245d1fc75786	f
+item.minecraft.netherite_horse_armor	255b41a1601e4cc6	m	netheritene Rossharnisch
+item.minecraft.netherite_ingot	52465f423d6be509	m
+item.minecraft.netherite_leggings	63551ebbd5f74870	m
+item.minecraft.netherite_nautilus_armor	b7a243dd265df89c	m	netheritene Nautiluspanzer
+item.minecraft.netherite_pickaxe	dffb89805fff6eb2	f
+item.minecraft.netherite_scrap	3a71a3316d4bb0c3	pl
+item.minecraft.netherite_shovel	cf1321199c21aa32	f
+item.minecraft.netherite_spear	42247fb30837b79f	m
+item.minecraft.netherite_sword	5ad466c43070dfa2	n
+item.minecraft.netherite_upgrade_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.oak_boat	27455599534e22ac	n
+item.minecraft.oak_chest_boat	fa85a2bbf1c2c3ab	n
+item.minecraft.ocean_explorer_map	d1a920274ede264d	f
+item.minecraft.ocean_monument_map	f2d8cdb603fc8bda	f
+item.minecraft.ocelot_spawn_egg	0b38ac9725bff7a9	n
+item.minecraft.ominous_bottle	cc09c4632f4a95f6	f	unheilvolle Flasche
+item.minecraft.ominous_trial_key	8432c714fcea94c1	m	unheilvolle Prüfungsschlüssel
+item.minecraft.orange_bundle	5ebad5e84282b5f2	n	orange Bündel
+item.minecraft.orange_cushion	fb38ecf2d574f8ef	n	orange Kissen
+item.minecraft.orange_dye	42b39fd09d5bfb63	m	orange Farbstoff
+item.minecraft.orange_harness	1fb4da3a3b716f17	n	orange Geschirr
+item.minecraft.painting	ca540a56b86331e3	n
+item.minecraft.pale_oak_boat	bc8295a3c872fc03	n
+item.minecraft.pale_oak_chest_boat	27ab364e88ccad71	n
+item.minecraft.panda_spawn_egg	59fdc5af8fb8f5bf	n
+item.minecraft.paper	bd73e528e1adf452	n
+item.minecraft.parched_spawn_egg	6bdc8b982359ee9c	n
+item.minecraft.parrot_spawn_egg	13f45cb2638d7021	n
+item.minecraft.phantom_membrane	4452aa10819a52d9	f
+item.minecraft.phantom_spawn_egg	01edd5df15faa3d6	n
+item.minecraft.pig_spawn_egg	084d0fef3edf02b0	n
+item.minecraft.piglin_banner_pattern	cba58ab494ca963c	f
+item.minecraft.piglin_brute_spawn_egg	770a079f92ede90a	n
+item.minecraft.piglin_spawn_egg	89685dd20879cdf3	n
+item.minecraft.pillager_spawn_egg	c3851eaead4e3105	n
+item.minecraft.pink_bundle	55709e54ca9326e4	n	rosa Bündel
+item.minecraft.pink_cushion	9bc2613d8b11b079	n	rosa Kissen
+item.minecraft.pink_dye	560128e6569f4f2c	m	rosa Farbstoff
+item.minecraft.pink_harness	6569c66464f40bae	n	rosa Geschirr
+item.minecraft.pitcher_plant	87610e7d27dc277c	f
+item.minecraft.pitcher_pod	a899e854049566f9	f
+item.minecraft.plains_village_map	1d2312d976d6bb87	f
+item.minecraft.plenty_pottery_shard	fb927be62263ae21	f
+item.minecraft.plenty_pottery_sherd	fb927be62263ae21	f
+item.minecraft.poisonous_potato	07794b0290713702	f	giftige Kartoffel
+item.minecraft.polar_bear_spawn_egg	7f0dc0826fc7fcb1	n
+item.minecraft.poplar_boat	471c54bdd04348dc	n
+item.minecraft.poplar_chest_boat	a5174217d7f3c73e	n
+item.minecraft.popped_chorus_fruit	474a940504ffc8ec	f	geplatzte Chorusfrucht
+item.minecraft.porkchop	d7d83edb514ebae1	n	rohe Schweinefleisch
+item.minecraft.potato	5e940ecd0c6ac6c8	f
+item.minecraft.potion	183a3ab5ab0b880e	m
+item.minecraft.potion.effect.awkward	434d1112c2ae2f07	m	seltsame Trank
+item.minecraft.potion.effect.empty	bfe125dc050a31d1	m	nicht braubare Trank
+item.minecraft.potion.effect.fire_resistance	d4c9a23dadc2855a	m
+item.minecraft.potion.effect.freezing	310cf794c3a9fafb	m
+item.minecraft.potion.effect.harming	15e7706d8f398a92	m
+item.minecraft.potion.effect.healing	1690f9c39b8e997c	m
+item.minecraft.potion.effect.infested	011a1bbc3b79d40c	m
+item.minecraft.potion.effect.invisibility	be1425675aa3eb1f	m
+item.minecraft.potion.effect.leaping	94756ac54c070951	m
+item.minecraft.potion.effect.levitation	aeb90fb34dfa2167	m
+item.minecraft.potion.effect.luck	517fad6a8c835b9a	m
+item.minecraft.potion.effect.mundane	ad47645d7e054729	m	gewöhnliche Trank
+item.minecraft.potion.effect.night_vision	83ce3af0f644783c	m
+item.minecraft.potion.effect.oozing	4a50c54450acdc9f	m
+item.minecraft.potion.effect.poison	c33ebcdd27caba8a	m
+item.minecraft.potion.effect.regeneration	c8644ef748b33806	m
+item.minecraft.potion.effect.slow_falling	953e5cc90fb79ba6	m
+item.minecraft.potion.effect.slowness	850a2f358b867657	m
+item.minecraft.potion.effect.strength	83e82069090de18a	m
+item.minecraft.potion.effect.swiftness	d645eccbc439a323	m
+item.minecraft.potion.effect.thick	3985acc385b93821	m	dickflüssige Trank
+item.minecraft.potion.effect.turtle_master	b2b1c53ff204a6f9	m
+item.minecraft.potion.effect.water	49df81f211ce412e	f
+item.minecraft.potion.effect.water_breathing	c47ddfa92433bddf	m
+item.minecraft.potion.effect.weakness	add997c8cbf9c202	m
+item.minecraft.potion.effect.weaving	9a188a3fd0efdb6e	m
+item.minecraft.potion.effect.wind_charged	71365b72e068d93f	m
+item.minecraft.pottery_shard_archer	3071e04e6f6ca85c	f
+item.minecraft.pottery_shard_arms_up	4686778fc21f40fa	f
+item.minecraft.pottery_shard_prize	b0822933922d359f	f
+item.minecraft.pottery_shard_skull	5902d3f287d49e5b	f
+item.minecraft.powder_snow_bucket	18c7b7107b944d1e	m
+item.minecraft.prismarine_crystals	d802ee5ef6805fcf	pl
+item.minecraft.prismarine_shard	c870fd62e507277d	f
+item.minecraft.prize_pottery_shard	b0822933922d359f	f
+item.minecraft.prize_pottery_sherd	b0822933922d359f	f
+item.minecraft.pufferfish	71f792627e3329fc	m
+item.minecraft.pufferfish_bucket	378b34a7ffa90a4d	m
+item.minecraft.pufferfish_spawn_egg	17a6839ca1b437ed	n
+item.minecraft.pumpkin_pie	4830d95f204446bf	m
+item.minecraft.pumpkin_seeds	3e375d6d706cd901	pl
+item.minecraft.purple_bundle	83306b7e8875ce09	n	violette Bündel
+item.minecraft.purple_cushion	5c210e7f22ce0400	n	violette Kissen
+item.minecraft.purple_dye	3a84496d7fd7ea0a	m	violette Farbstoff
+item.minecraft.purple_harness	7e17234ce9d49d47	n	violette Geschirr
+item.minecraft.quartz	4dec3697a47d3e5a	m
+item.minecraft.rabbit	a83d5612a50b41dd	n	rohe Kaninchen
+item.minecraft.rabbit_foot	1de672f0499dde32	f
+item.minecraft.rabbit_hide	3d7ccea579b97a7e	n
+item.minecraft.rabbit_spawn_egg	bb1928618051b47b	n
+item.minecraft.rabbit_stew	20143b35635feecc	n
+item.minecraft.raiser_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.ravager_spawn_egg	4c80c3c460855a93	n
+item.minecraft.raw_copper	6b2dd161c1b1524c	n
+item.minecraft.raw_gold	4d275816594ede70	n
+item.minecraft.raw_iron	09842cf0356366f8	n
+item.minecraft.recovery_compass	f977c081ec68aad7	m
+item.minecraft.red_bundle	5d9dbb4efaecd1af	n	rote Bündel
+item.minecraft.red_cushion	ff1518339389eb3b	n	rote Kissen
+item.minecraft.red_dye	56bb155c60f40f52	m	rote Farbstoff
+item.minecraft.red_harness	c6ccc54e259ef24b	n	rote Geschirr
+item.minecraft.redstone	b6754474010e165a	m
+item.minecraft.resin_brick	26591a47346c5736	m
+item.minecraft.resin_clump	37c01796e4633824	m
+item.minecraft.rib_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.rotten_flesh	8793ad91afd9b948	n	verrottete Fleisch
+item.minecraft.saddle	6c6f10f9a774f0c1	m
+item.minecraft.salmon	cdad23f0cc30dbe6	m	rohe Lachs
+item.minecraft.salmon_bucket	2b2e22972c16c360	m
+item.minecraft.salmon_spawn_egg	9b924bb2a9f30d74	n
+item.minecraft.savanna_village_map	8af02ed203b1e124	f
+item.minecraft.scrape_pottery_sherd	c581c57a93f1d5e5	f
+item.minecraft.scute	d20c4efc6cd96fd1	n
+item.minecraft.sentry_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.shaper_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.sheaf_pottery_shard	9236ee5f7c6ba23d	f
+item.minecraft.sheaf_pottery_sherd	9236ee5f7c6ba23d	f
+item.minecraft.shears	e6532e1b964c2ef6	f
+item.minecraft.sheep_spawn_egg	84c302706f0fb53a	n
+item.minecraft.shelter_pottery_shard	948d8d374a960194	f
+item.minecraft.shelter_pottery_sherd	948d8d374a960194	f
+item.minecraft.shield	c4b03bc4e0a62ae4	m
+item.minecraft.shulker_shell	f04086185dbd098f	f
+item.minecraft.shulker_spawn_egg	ca2fe94017a75327	n
+item.minecraft.sign	c4b03bc4e0a62ae4	n
+item.minecraft.silence_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.silverfish_spawn_egg	8c0bf293b5bec110	n
+item.minecraft.skeleton_horse_spawn_egg	95e6ce035447a298	n
+item.minecraft.skeleton_spawn_egg	44c9f64973555815	n
+item.minecraft.skull_banner_pattern	cba58ab494ca963c	f
+item.minecraft.skull_pottery_shard	5902d3f287d49e5b	f
+item.minecraft.skull_pottery_sherd	5902d3f287d49e5b	f
+item.minecraft.slime_ball	c3249e2d96f549f9	m
+item.minecraft.slime_spawn_egg	8ee88446122e92dc	n
+item.minecraft.smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.sniffer_spawn_egg	fe5a2a04c6d31ad3	n
+item.minecraft.snort_pottery_shard	381271129d2b2f5a	f
+item.minecraft.snort_pottery_sherd	381271129d2b2f5a	f
+item.minecraft.snout_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.snow_golem_spawn_egg	7be74961b63aafc3	n
+item.minecraft.snowball	655e68be9719aa15	m
+item.minecraft.snowy_village_map	d94251ba8067223b	f
+item.minecraft.spectral_arrow	34fb0ae9a46a0229	m
+item.minecraft.spider_eye	083548b069582cc2	n
+item.minecraft.spider_spawn_egg	dc4a44a70f76976e	n
+item.minecraft.spire_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.splash_potion	5977b07f8ae4e4c6	m
+item.minecraft.splash_potion.effect.awkward	55887c59d1727d5a	m	seltsame Wurftrank
+item.minecraft.splash_potion.effect.empty	e7034c1b4b1694b2	m	nicht braubare Wurftrank
+item.minecraft.splash_potion.effect.fire_resistance	873cf30cd39e9389	m
+item.minecraft.splash_potion.effect.freezing	321d2430eb1f8457	m
+item.minecraft.splash_potion.effect.harming	6551c8adc728be9a	m
+item.minecraft.splash_potion.effect.healing	fbb8abd14ad19b69	m
+item.minecraft.splash_potion.effect.infested	94cc0cab3e61eeef	m
+item.minecraft.splash_potion.effect.invisibility	1283f8e9856ccfdd	m
+item.minecraft.splash_potion.effect.leaping	70050454c7cee515	m
+item.minecraft.splash_potion.effect.levitation	3de1e05785d8c218	m
+item.minecraft.splash_potion.effect.luck	1bc20175e68c7f03	m
+item.minecraft.splash_potion.effect.mundane	dbb948149402ead5	m	gewöhnliche Wurftrank
+item.minecraft.splash_potion.effect.night_vision	78face56994f5e8f	m
+item.minecraft.splash_potion.effect.oozing	b64ff92b7c4a8eca	m
+item.minecraft.splash_potion.effect.poison	25337d778afeb45f	m
+item.minecraft.splash_potion.effect.regeneration	2701712176334dfe	m
+item.minecraft.splash_potion.effect.slow_falling	b8bc2e55efc22851	m
+item.minecraft.splash_potion.effect.slowness	d85b75b3c74b6c74	m
+item.minecraft.splash_potion.effect.strength	0a617265ffbada33	m
+item.minecraft.splash_potion.effect.swiftness	29fb8bbec441ff46	m
+item.minecraft.splash_potion.effect.thick	46591dc3f05c0379	m	dickflüssige Wurftrank
+item.minecraft.splash_potion.effect.turtle_master	03d4c3e53034558a	m
+item.minecraft.splash_potion.effect.water	7c68709131f8fa04	f	werfbare Wasserflasche
+item.minecraft.splash_potion.effect.water_breathing	2a8b7e0836c35c07	m
+item.minecraft.splash_potion.effect.weakness	eb70f6739b04b448	m
+item.minecraft.splash_potion.effect.weaving	1dfbc504e4d7a93c	m
+item.minecraft.splash_potion.effect.wind_charged	b6bbba36321fa59a	m
+item.minecraft.spruce_boat	3fa7460621e2d84d	n
+item.minecraft.spruce_chest_boat	d5524b77837c0270	n
+item.minecraft.spyglass	c339019bfab64d6d	n
+item.minecraft.squid_spawn_egg	442d0ad16d7d94d6	n
+item.minecraft.stick	d5cade7ef3191690	m
+item.minecraft.stone_axe	f78a2299e76617c3	f
+item.minecraft.stone_hoe	6f8a8ef3d0db8a56	f
+item.minecraft.stone_pickaxe	02aa7fce79d6afdc	f
+item.minecraft.stone_shovel	adb9581cce00b271	f
+item.minecraft.stone_spear	f9a892155a5e1bea	m
+item.minecraft.stone_sword	6111c4311ff4fe52	n
+item.minecraft.straw_bed	70de67780f984d78	n
+item.minecraft.stray_spawn_egg	4c80c51a7b6f1fae	n
+item.minecraft.strider_spawn_egg	30f232d775318bc3	n
+item.minecraft.string	b5d12c020e844dd7	m
+item.minecraft.sugar	22e96d9a8d33ca56	m
+item.minecraft.sulfur_cube_bucket	fe7d5d1332e364bd	m
+item.minecraft.sulfur_cube_spawn_egg	8cc60ba78913fd05	n
+item.minecraft.suspicious_stew	d2daab3207386bd3	f	seltsame Suppe
+item.minecraft.swamp_explorer_map	b8b3e16cca961ed7	f
+item.minecraft.swamp_hut_map	abed02b4ddd03abd	f
+item.minecraft.sweet_berries	0263cb82eeca929b	pl
+item.minecraft.tadpole_bucket	c2c30eec110e97cf	m
+item.minecraft.tadpole_spawn_egg	151551775520892d	n
+item.minecraft.taiga_village_map	61dd471bfa65b34e	f
+item.minecraft.tide_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.tipped_arrow	928d67c60d1aac9e	m	getränkte Pfeil
+item.minecraft.tipped_arrow.effect.awkward	928d67c60d1aac9e	m	getränkte Pfeil
+item.minecraft.tipped_arrow.effect.empty	e7c1eeec018d8134	m	nicht herstellbare getränkte Pfeil
+item.minecraft.tipped_arrow.effect.fire_resistance	6a399267d17124aa	m
+item.minecraft.tipped_arrow.effect.freezing	26edcbae79c81ca2	m
+item.minecraft.tipped_arrow.effect.harming	ac6192bfd84b54ae	m
+item.minecraft.tipped_arrow.effect.healing	fd787a225e87dabc	m
+item.minecraft.tipped_arrow.effect.infested	b17f22af1695945f	m
+item.minecraft.tipped_arrow.effect.invisibility	4fe739189a668463	m
+item.minecraft.tipped_arrow.effect.leaping	a819163b004274da	m
+item.minecraft.tipped_arrow.effect.levitation	2e9b539afd216592	m
+item.minecraft.tipped_arrow.effect.luck	fe9a4c3135708b81	m
+item.minecraft.tipped_arrow.effect.mundane	928d67c60d1aac9e	m	getränkte Pfeil
+item.minecraft.tipped_arrow.effect.night_vision	ab9d38f3d159069e	m
+item.minecraft.tipped_arrow.effect.oozing	100b3af9b22dee3a	m
+item.minecraft.tipped_arrow.effect.poison	8362f4f34cb4b72b	m
+item.minecraft.tipped_arrow.effect.regeneration	90f7c205c2222a53	m
+item.minecraft.tipped_arrow.effect.slow_falling	b89b230ca0f0d398	m
+item.minecraft.tipped_arrow.effect.slowness	01c18842b00647ee	m
+item.minecraft.tipped_arrow.effect.strength	d294acf0e5bd0791	m
+item.minecraft.tipped_arrow.effect.swiftness	203e8418cfea4eb3	m
+item.minecraft.tipped_arrow.effect.thick	928d67c60d1aac9e	m	getränkte Pfeil
+item.minecraft.tipped_arrow.effect.turtle_master	d0df712d706e810b	m
+item.minecraft.tipped_arrow.effect.water	4882dc5e0a483b1e	m	nasse Pfeil
+item.minecraft.tipped_arrow.effect.water_breathing	7f96756ed926f7ca	m
+item.minecraft.tipped_arrow.effect.weakness	82c267b4c612b0d5	m
+item.minecraft.tipped_arrow.effect.weaving	edfa187d8a7382c2	m
+item.minecraft.tipped_arrow.effect.wind_charged	97e2296235c5b51d	m
+item.minecraft.tnt_minecart	2561c7a6218f31f6	f
+item.minecraft.torchflower_seeds	c344d319595454c9	pl
+item.minecraft.totem_of_undying	e7ab6d2e4108d252	n
+item.minecraft.trader_llama_spawn_egg	20cd1904cff4cf71	n
+item.minecraft.trial_explorer_map	db7fb983aa0ead1e	f
+item.minecraft.trial_key	5677010a0e038e84	m
+item.minecraft.trident	867dea7d97291592	m
+item.minecraft.tropical_fish	d8259ed4ea64bfa6	m
+item.minecraft.tropical_fish_bucket	d31b440883fc6bc4	m
+item.minecraft.tropical_fish_spawn_egg	6cc465d794e7242b	n
+item.minecraft.turtle_helmet	734fa221c83e9545	m
+item.minecraft.turtle_scute	f773a594d47e988b	n
+item.minecraft.turtle_spawn_egg	d4f466dfbd000109	n
+item.minecraft.vex_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.vex_spawn_egg	57ba91b3fbdf33f5	n
+item.minecraft.villager_spawn_egg	64ea9d0bedc248e2	n
+item.minecraft.vindicator_spawn_egg	4d5caf00c82c1449	n
+item.minecraft.wandering_trader_spawn_egg	407c283b7cd98970	n
+item.minecraft.ward_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.warden_spawn_egg	e00c510fb97a032d	n
+item.minecraft.warm_ocean_ruins_map	a9905cd6898430d3	f
+item.minecraft.warped_fungus_on_a_stick	13eabbcb7b4b827d	f
+item.minecraft.water_bucket	0a67ff21c3036877	m
+item.minecraft.wayfinder_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.wheat	5de5fdf7f8a2b5d8	m
+item.minecraft.wheat_seeds	5bb7f82e5d798d53	pl
+item.minecraft.white_bundle	4bd8a8e9f95fd68e	n	weiße Bündel
+item.minecraft.white_cushion	09337477d0368720	n	weiße Kissen
+item.minecraft.white_dye	6896bfec8e98d870	m	weiße Farbstoff
+item.minecraft.white_harness	9dec1df239674296	n	weiße Geschirr
+item.minecraft.wild_armor_trim_smithing_template	6bd16fd3c44dbb38	f
+item.minecraft.wind_charge	a01f8b91434114eb	f
+item.minecraft.witch_spawn_egg	9cf8bc90f434315a	n
+item.minecraft.wither_skeleton_spawn_egg	d13722544298ede3	n
+item.minecraft.wither_spawn_egg	a791b872a9ed7bf6	n
+item.minecraft.wolf_armor	a2261a755ddb0167	m
+item.minecraft.wolf_spawn_egg	f03c3059c268dda1	n
+item.minecraft.wooden_axe	26e9efb5e67970af	f
+item.minecraft.wooden_hoe	9a8724b7becee3c7	f
+item.minecraft.wooden_pickaxe	83a65697f5c6b0cd	f
+item.minecraft.wooden_shovel	8cfd17312b7e3c1b	f
+item.minecraft.wooden_spear	d956a863cc6c065f	m
+item.minecraft.wooden_sword	70dcdc232915fc60	n
+item.minecraft.woodland_explorer_map	4a0df41e48f9b75a	f
+item.minecraft.woodland_mansion_map	7cce06addf116fe7	f
+item.minecraft.writable_book	7e2e79eec14ad3a4	n
+item.minecraft.written_book	c2862a8367d9e9f1	n	beschriebene Buch
+item.minecraft.yellow_bundle	e5b758042321c3e4	n	gelbe Bündel
+item.minecraft.yellow_cushion	73c67110209146ab	n	gelbe Kissen
+item.minecraft.yellow_dye	0fe52253812e004b	m	gelbe Farbstoff
+item.minecraft.yellow_harness	990d34817660d8e0	n	gelbe Geschirr
+item.minecraft.zoglin_spawn_egg	705f741be8836ff7	n
+item.minecraft.zombie_horse_spawn_egg	d1c22fd0a6f5ff8e	n
+item.minecraft.zombie_nautilus_spawn_egg	5c2ebe66f54a3021	n
+item.minecraft.zombie_spawn_egg	45cd261746302281	n
+item.minecraft.zombie_villager_spawn_egg	b4645e14895ea44b	n
+item.minecraft.zombified_piglin_spawn_egg	fffec5fb0e33a794	n
