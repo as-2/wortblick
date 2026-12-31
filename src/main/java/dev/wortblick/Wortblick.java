@@ -23,7 +23,7 @@ public final class Wortblick implements ClientModInitializer {
     private static final System.Logger LOG = System.getLogger("Wortblick");
     private static final Path FILE = FabricLoader.getInstance().getConfigDir().resolve("wortblick.json");
     private Config config = Config.load(FILE);
-    private final VoiceOutput voice = new VoiceOutput(() -> config.volume);
+    private final VoiceOutput voice = new VoiceOutput(() -> config.volume, () -> config.whisperMode);
     private final Speech speech = new Speech(() -> TimeUnit.NANOSECONDS.toMillis(System.nanoTime()), voice);
     private Lexicon lex;
     private Lexicon.Entry hand, target;
