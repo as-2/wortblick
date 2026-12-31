@@ -41,6 +41,7 @@ final class SettingsScreen extends Screen {
             });
             toggle(0,5,"Nebenhand","Use the offhand when the main hand is empty",c.offhand,() -> c.offhand = !c.offhand);
             toggle(1,5,"Englische Hilfe","English hover hints",c.hints,() -> c.hints = !c.hints);
+            toggle(0,6,"Flüstermodus","Whisper mode",c.whisperMode,() -> { c.whisperMode = !c.whisperMode; voice.stop(); });
         } else {
             toggle(0,1,"Hand anzeigen","Show held item",c.hand,() -> c.hand = !c.hand);
             toggle(1,1,"Blick anzeigen","Show crosshair target",c.gaze,() -> c.gaze = !c.gaze);
