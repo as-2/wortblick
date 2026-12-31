@@ -677,6 +677,7 @@ block.minecraft.nether_sprouts	e0940256d7a616f1	pl
 block.minecraft.nether_wart	ff9141e6f3d1b523	pl
 block.minecraft.nether_wart_block	ccf804c70a127688	m
 block.minecraft.netherite_block	594eb8b53c4fe2e8	m
+block.minecraft.netherrack	0ef0e9678e62db2d	m
 block.minecraft.note_block	7cae4131e2e582f3	m
 block.minecraft.oak_button	ab946603268050be	m
 block.minecraft.oak_door	5d209c5a829ec5da	f
@@ -996,6 +997,7 @@ block.minecraft.sandstone_slab	a1c94441a84f297d	f
 block.minecraft.sandstone_stairs	056ccde59677260e	f
 block.minecraft.sandstone_wall	3c67881daf428ec3	f
 block.minecraft.scaffolding	90b23c1a3940b694	n
+block.minecraft.sculk	df43309d3ccbfa47	m
 block.minecraft.sculk_catalyst	ca76d39d0f0079fb	m
 block.minecraft.sculk_sensor	79ea520f67abc44c	m
 block.minecraft.sculk_shrieker	159237c3184a5b19	m
@@ -1342,6 +1344,7 @@ entity.minecraft.end_crystal	43463fdd7901fa55	m
 entity.minecraft.ender_dragon	240da454ac46bd4e	m
 entity.minecraft.ender_pearl	a6431ff6d40d22a0	f	geworfene Enderperle
 entity.minecraft.enderman	1bb6a56eb9c0b7ae	m
+entity.minecraft.endermite	630bf26fd1cb129e	f
 entity.minecraft.evoker	661988d2761fe4d6	m
 entity.minecraft.evoker_fangs	6c90b49d8e48cede	pl
 entity.minecraft.experience_bottle	c8a17f13569d0e05	n	geworfene Erfahrungsfläschchen
@@ -1387,6 +1390,7 @@ entity.minecraft.mangrove_chest_boat	75f606e7dd59df6b	n
 entity.minecraft.mannequin	2fd90e7e7b3eb02b	f
 entity.minecraft.marker	13ce08699c85c1f2	m
 entity.minecraft.minecart	12593033bc5d791a	f
+entity.minecraft.mooshroom	3682d806a756049f	f
 entity.minecraft.mule	c9a8c7ebe871c48b	n
 entity.minecraft.nautilus	414c90be7fed62c4	m
 entity.minecraft.oak_boat	27455599534e22ac	n
