@@ -9,3 +9,6 @@ out/
 .env
 .venv/
 __pycache__/
+
+generated/
+.voice-cache/
