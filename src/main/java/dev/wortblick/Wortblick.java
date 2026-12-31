@@ -27,7 +27,7 @@ public final class Wortblick implements ClientModInitializer {
     private final Speech speech = new Speech(() -> TimeUnit.NANOSECONDS.toMillis(System.nanoTime()), voice);
     private Lexicon lex;
     private Lexicon.Entry hand, target;
-    private KeyMapping reveal, sayHand, sayGaze;
+    private KeyMapping reveal, sayHand, sayGaze, settings;
     private boolean hintSent;
     private Object lastWorld;
 
@@ -42,6 +42,7 @@ public final class Wortblick implements ClientModInitializer {
         reveal = bind(category, "reveal", InputConstants.KEY_G);
         sayHand = bind(category, "hand", InputConstants.KEY_J);
         sayGaze = bind(category, "target", InputConstants.KEY_K);
+        settings = bind(category, "settings", InputConstants.KEY_Y);
         ResourceLoader.get(PackType.CLIENT_RESOURCES).registerReloadListener(id("languages"),
                 (ResourceManagerReloadListener) manager -> reload(Minecraft.getInstance()));
         ClientTickEvents.END_CLIENT_TICK.register(this::tick);
@@ -93,6 +94,14 @@ public final class Wortblick implements ClientModInitializer {
             lastWorld = game.level;
             speech.reset();
             hand = target = null;
+        }
+        if (game.gui.screen() == null && settings.consumeClick()) {
+            game.gui.setScreen(new SettingsScreen(config, updated -> {
+                config = updated;
+                speech.enable(config.speech);
+                config.save(FILE);
+            }, voice));
+            return;
         }
         if (!german(game) || !game.isWindowActive() || game.gui.overlay() != null) {
             speech.reset();
