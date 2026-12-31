@@ -9,6 +9,7 @@ final class Config {
     private static final Gson JSON = new GsonBuilder().setPrettyPrinting().create();
     boolean speech = true, handAuto = true, menuAuto = true, gazeAuto, offhand;
     boolean hand = true, gaze = true, hints = true, background = true;
+    boolean whisperMode = false;
     int volume = 80, handMs = 3000, menuMs = 1000, corner, x = 8, y = 8, scale = 100;
 
     static Config load(Path file) {
