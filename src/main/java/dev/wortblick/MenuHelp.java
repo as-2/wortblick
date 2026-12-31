@@ -46,7 +46,7 @@ final class MenuHelp {
             speech.clear(HOVER);
             return;
         }
-        if (c.hints) drawHint(graphics,widget,label.english());
+        if (c.hints) drawHint(graphics,label.english());
         speech.watch(HOVER,new Hover(screen,widget,label.german()),label.speak(),c.menuMs,c.menuAuto);
     }
 
@@ -66,14 +66,14 @@ final class MenuHelp {
         return null;
     }
 
-    // A passive strip on the opposite edge avoids replacing the game's own delayed tooltip.
-    private static void drawHint(GuiGraphicsExtractor g, AbstractWidget widget, String text) {
+    // A fixed top-center strip provides consistent translation placement.
+    private static void drawHint(GuiGraphicsExtractor g, String text) {
         var font = Minecraft.getInstance().font;
         var lines = font.split(Component.literal(text),Math.max(24,g.guiWidth()-28));
         int w = lines.stream().mapToInt(font::width).max().orElse(0) + 12;
         int h = lines.size()*(font.lineHeight+2)+6;
         int x = (g.guiWidth()-w)/2;
-        int y = widget.getY() > g.guiHeight()/2 ? 5 : g.guiHeight()-h-5;
+        int y = 5;
         g.nextStratum();
         g.fill(x,y,x+w,y+h,0xe5100d18);
         g.fill(x,y,x+2,y+h,0xff83dac9);
