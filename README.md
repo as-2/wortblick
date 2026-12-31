@@ -8,9 +8,9 @@ This is a **0.1.0 prototype**. The [original design brief](docs/Minecraft-German
 I have been casually learning German for quite a bit, and am probably at an A1-A2 level. My Spanish is around high B2, so I can just switch the language normally and play, but since I need more support for German, I decided to create a mod to facilitate learning while making sure that I don't just get lost in the menus XD. I would like to not only just learn vocabulary, but also pronunciation and ARTICLES (of course - I am so terrible at them). So with this lil mod, here are some main features:
 
 - If you hold something in your hand or look at something, then the words appear (in proper Minecraft font) on the top left corner of the screen in German, and stay there until you hold something else or look somewhere else.
-- If you hold the item for 1-2 seconds, then the word and its appropriate article are said aloud - who wouldn't want some german TTS (ty piper) murmuring in their ear "diamond pickaxe" as they run around a cave, amiright?
+- If you hold the item for 1-2 seconds, then the word and its appropriate article are said aloud - who wouldn't want some german TTS (ty [piper](https://piper.ttstool.com/)) murmuring in their ear "diamond pickaxe" as they run around a cave, amiright?
 - When in your inventory, if you hover over an item, it is shown in German, then with its article, then in English. And of course, it is also read aloud.
-- When navigating any menus or buttons, the English text is also shown at the top/bottom of the screen and hovering over a button also gives a spoken pronunciation.
+- When navigating any menus or buttons, the English text is also shown at the top of the screen and hovering over a button also gives a spoken pronunciation.
 
 Note that both the German and English text are taken directly from Minecraft's official German and English localization files, so it is all accurate. However, Minecraft's translations generally don't include grammatical gender or articles, so those were done by an LLM. The LLM also did adjective declension and adjusted the entries accordingly, but idek what that means if i'm being honest...
 
